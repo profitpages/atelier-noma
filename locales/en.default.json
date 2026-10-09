@@ -158,7 +158,8 @@
     "add_to_bag_2": "Add to bag +",
     "choose_options": "Choose options +",
     "page_2": "— Page",
-    "skip_to_content": "Skip to content"
+    "skip_to_content": "Skip to content",
+    "featured_choose_product": "Choose a product to feature."
   },
   "theme_js": {
     "add_to_cart": "Add to bag",
