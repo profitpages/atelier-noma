@@ -12,7 +12,10 @@
       "add_to_cart": "Add to bag",
       "sold_out": "Sold out",
       "unavailable": "Unavailable"
-    }
+    },
+    "rating": "{{ rating }} out of {{ max }} stars",
+    "choose_options_for": "Choose options for {{ title }}",
+    "add_title": "Add {{ title }} to cart"
   },
   "theme": {
     "store_services": "Store services",
@@ -171,5 +174,33 @@
     "unavailable": "Unavailable",
     "view_cart": "View your bag",
     "cart_empty": "Your bag is empty."
+  },
+  "addons": {
+    "qb_heading": "Buy more, save more",
+    "qb_each": "{{ price }} each",
+    "bundle_kicker": "Complete the look",
+    "bundle_this": "This item",
+    "bundle_save": "Save {{ amount }}",
+    "bundle_total": "Together",
+    "bundle_add": "Add both to bag",
+    "choose_options_for": "Choose options for {{ title }}",
+    "add_title": "Add {{ title }}",
+    "reviews_more": "More reviews",
+    "reviews_empty_editor": "Reviews you import in Profit Pages show here.",
+    "reward_ship_html": "You're <strong>{{ amount }}</strong> away from free shipping.",
+    "reward_percent_html": "You're <strong>{{ amount }}</strong> away from {{ percent }}% off.",
+    "reward_gift_html": "You're <strong>{{ amount }}</strong> away from a free gift.",
+    "reward_all": "You've unlocked every reward.",
+    "reward_ship_short": "Free shipping",
+    "reward_percent_short": "{{ percent }}% off",
+    "reward_gift_short": "Free gift",
+    "timer_default": "Your bag is reserved for {{ time }}",
+    "upsells_heading": "You may also like",
+    "payment_methods": "Payment methods we accept",
+    "qb_save": "Save {{ amount }}"
+  },
+  "cart": {
+    "free_shipping_remaining_html": "You're <strong>{{ amount }}</strong> away from free shipping.",
+    "free_shipping_progress": "Free shipping progress"
   }
 }
