@@ -1,0 +1,117 @@
+{% assign populated = 0 %}{% for block in section.blocks %}{% if block.settings.image != blank %}{% assign populated = populated | plus: 1 %}{% endif %}{% endfor %}{% if populated > 0 or request.design_mode %}
+<section class="noma-module module-{{ section.settings.scheme }} logo-strip" style="--module-top:{{ section.settings.padding_top }}px;--module-bottom:{{ section.settings.padding_bottom }}px" aria-labelledby="ModuleTitle-{{ section.id }}"><div class="container">{% render 'module-heading', section: section %}
+<div class="logo-grid">{% for block in section.blocks %}{% if block.settings.image != blank or request.design_mode %}<div class="logo-item" {{ block.shopify_attributes }}>{% if block.settings.image != blank %}{% if block.settings.link != blank %}<a href="{{ block.settings.link }}">{% endif %}{{ block.settings.image | image_url: width: 400 | image_tag: loading: 'lazy', alt: block.settings.alt }}{% if block.settings.link != blank %}</a>{% endif %}{% else %}<span class="logo-placeholder">Your logo here</span>{% endif %}</div>{% endif %}{% endfor %}</div></div></section>{% endif %}
+
+{% schema %}
+{
+  "name": "Press & partner logos",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Press & partners"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "In good company."
+    },
+    {
+      "type": "richtext",
+      "id": "intro",
+      "label": "Introduction"
+    },
+    {
+      "type": "select",
+      "id": "scheme",
+      "label": "Palette",
+      "options": [
+        {
+          "value": "paper",
+          "label": "Ivory"
+        },
+        {
+          "value": "stone",
+          "label": "Stone"
+        },
+        {
+          "value": "ink",
+          "label": "Ink"
+        }
+      ],
+      "default": "paper"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top spacing",
+      "min": 24,
+      "max": 120,
+      "step": 8,
+      "unit": "px",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom spacing",
+      "min": 24,
+      "max": 120,
+      "step": 8,
+      "unit": "px",
+      "default": 80
+    }
+  ],
+  "presets": [
+    {
+      "name": "Press & partner logos",
+      "blocks": [
+        {
+          "type": "logo"
+        },
+        {
+          "type": "logo"
+        },
+        {
+          "type": "logo"
+        },
+        {
+          "type": "logo"
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "logo",
+      "name": "Logo",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Logo image"
+        },
+        {
+          "type": "text",
+          "id": "alt",
+          "label": "Publication or partner name"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 12
+}
+{% endschema %}

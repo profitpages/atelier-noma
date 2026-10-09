@@ -1,0 +1,27 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-collection",
+      "settings": {}
+    },
+    "story": {
+      "type": "image-story",
+      "settings": {
+        "heading": "For the way\ndays unfold.",
+        "eyebrow": "The quiet season",
+        "fallback": "noma-essentials",
+        "alt": "Natural textures and understated everyday layers",
+        "button": "Shop all pieces"
+      }
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "story",
+    "newsletter"
+  ]
+}

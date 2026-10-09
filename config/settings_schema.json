@@ -1,0 +1,76 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "Atelier Noma",
+    "theme_version": "1.1.0",
+    "theme_author": "Atelier Noma",
+    "theme_documentation_url": "https://help.shopify.com/en/manual/online-store/themes",
+    "theme_support_url": "https://help.shopify.com/"
+  },
+  {
+    "name": "Brand identity",
+    "settings": [
+      {
+        "type": "text",
+        "id": "brand_name",
+        "label": "Brand name",
+        "default": "Atelier Noma"
+      },
+      {
+        "type": "image_picker",
+        "id": "logo",
+        "label": "Logo (optional)"
+      },
+      {
+        "type": "image_picker",
+        "id": "favicon",
+        "label": "Favicon"
+      },
+      {
+        "type": "url",
+        "id": "instagram_url",
+        "label": "Instagram URL"
+      },
+      {
+        "type": "url",
+        "id": "pinterest_url",
+        "label": "Pinterest URL"
+      }
+    ]
+  },
+  {
+    "name": "Palette",
+    "settings": [
+      {
+        "type": "color",
+        "id": "color_background",
+        "label": "Ivory background",
+        "default": "#f7f4ee"
+      },
+      {
+        "type": "color",
+        "id": "color_text",
+        "label": "Ink text",
+        "default": "#292820"
+      },
+      {
+        "type": "color",
+        "id": "color_accent",
+        "label": "Bronze accent",
+        "default": "#6b4d36"
+      },
+      {
+        "type": "color",
+        "id": "color_surface",
+        "label": "Stone surfaces",
+        "default": "#e9e4d9"
+      },
+      {
+        "type": "color",
+        "id": "color_border",
+        "label": "Borders",
+        "default": "#d9d4c9"
+      }
+    ]
+  }
+]

@@ -1,0 +1,216 @@
+{
+  "sections": {
+    "video_reviews": {
+      "type": "video-reviews",
+      "settings": {},
+      "blocks": {
+        "item1": {
+          "type": "review",
+          "settings": {
+            "fallback": "noma-hero"
+          }
+        },
+        "item2": {
+          "type": "review",
+          "settings": {
+            "fallback": "noma-trench"
+          }
+        },
+        "item3": {
+          "type": "review",
+          "settings": {
+            "fallback": "noma-dress"
+          }
+        },
+        "item4": {
+          "type": "review",
+          "settings": {
+            "fallback": "noma-essentials"
+          }
+        }
+      },
+      "block_order": [
+        "item1",
+        "item2",
+        "item3",
+        "item4"
+      ]
+    },
+    "multirow": {
+      "type": "multirow",
+      "settings": {},
+      "blocks": {
+        "item1": {
+          "type": "row",
+          "settings": {
+            "heading": "A feeling for texture.",
+            "fallback": "noma-detail"
+          }
+        },
+        "item2": {
+          "type": "row",
+          "settings": {
+            "heading": "A considered point of view.",
+            "fallback": "noma-studio"
+          }
+        }
+      },
+      "block_order": [
+        "item1",
+        "item2"
+      ]
+    },
+    "multicolumn": {
+      "type": "multicolumn",
+      "settings": {},
+      "blocks": {
+        "item1": {
+          "type": "column",
+          "settings": {
+            "heading": "Shape & silhouette.",
+            "fallback": "noma-hero"
+          }
+        },
+        "item2": {
+          "type": "column",
+          "settings": {
+            "heading": "Texture & touch.",
+            "fallback": "noma-knit"
+          }
+        },
+        "item3": {
+          "type": "column",
+          "settings": {
+            "heading": "Your way to wear.",
+            "fallback": "noma-journal"
+          }
+        }
+      },
+      "block_order": [
+        "item1",
+        "item2",
+        "item3"
+      ]
+    },
+    "image_with_text": {
+      "type": "image-with-text",
+      "settings": {}
+    },
+    "shoppable_lookbook": {
+      "type": "shoppable-lookbook",
+      "settings": {},
+      "blocks": {
+        "item1": {
+          "type": "look",
+          "settings": {
+            "heading": "Soft tailoring.",
+            "fallback": "noma-trench"
+          }
+        }
+      },
+      "block_order": [
+        "item1"
+      ]
+    },
+    "faq": {
+      "type": "faq",
+      "settings": {},
+      "blocks": {
+        "item1": {
+          "type": "question",
+          "settings": {
+            "question": "How do I find my size?"
+          }
+        },
+        "item2": {
+          "type": "question",
+          "settings": {
+            "question": "How should I care for my pieces?"
+          }
+        },
+        "item3": {
+          "type": "question",
+          "settings": {
+            "question": "What are the delivery options?"
+          }
+        },
+        "item4": {
+          "type": "question",
+          "settings": {
+            "question": "How do returns work?"
+          }
+        }
+      },
+      "block_order": [
+        "item1",
+        "item2",
+        "item3",
+        "item4"
+      ]
+    },
+    "rich_text": {
+      "type": "rich-text",
+      "settings": {}
+    },
+    "image_banner": {
+      "type": "image-banner",
+      "settings": {}
+    },
+    "customer_quotes": {
+      "type": "customer-quotes",
+      "settings": {},
+      "blocks": {
+        "item1": {
+          "type": "quote"
+        },
+        "item2": {
+          "type": "quote"
+        },
+        "item3": {
+          "type": "quote"
+        }
+      },
+      "block_order": [
+        "item1",
+        "item2",
+        "item3"
+      ]
+    },
+    "logo_strip": {
+      "type": "logo-strip",
+      "settings": {},
+      "blocks": {
+        "item1": {
+          "type": "logo"
+        },
+        "item2": {
+          "type": "logo"
+        },
+        "item3": {
+          "type": "logo"
+        },
+        "item4": {
+          "type": "logo"
+        }
+      },
+      "block_order": [
+        "item1",
+        "item2",
+        "item3",
+        "item4"
+      ]
+    }
+  },
+  "order": [
+    "video_reviews",
+    "multirow",
+    "multicolumn",
+    "image_with_text",
+    "shoppable_lookbook",
+    "faq",
+    "rich_text",
+    "image_banner",
+    "customer_quotes",
+    "logo_strip"
+  ]
+}

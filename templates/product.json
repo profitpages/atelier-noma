@@ -1,0 +1,32 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "settings": {},
+      "blocks": {
+        "details": {
+          "type": "accordion",
+          "settings": {
+            "heading": "Details & care"
+          }
+        }
+      },
+      "block_order": [
+        "details"
+      ]
+    },
+    "recommendations": {
+      "type": "product-recommendations",
+      "settings": {}
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "recommendations",
+    "newsletter"
+  ]
+}

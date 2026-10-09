@@ -1,0 +1,20 @@
+{
+  "current": {
+    "brand_name": "Atelier Noma",
+    "color_background": "#f7f4ee",
+    "color_text": "#292820",
+    "color_accent": "#6b4d36",
+    "color_surface": "#e9e4d9",
+    "color_border": "#d9d4c9"
+  },
+  "presets": {
+    "Atelier Noma": {
+      "brand_name": "Atelier Noma",
+      "color_background": "#f7f4ee",
+      "color_text": "#292820",
+      "color_accent": "#6b4d36",
+      "color_surface": "#e9e4d9",
+      "color_border": "#d9d4c9"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+<section class="intro"><span class="eyebrow">{{ section.settings.eyebrow | escape }}</span><h2>{{ section.settings.heading | escape }}</h2><p>{{ section.settings.text | escape }}</p></section>
+
+{% schema %}
+{
+  "name": "Brand introduction",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "The wardrobe, considered"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Less, but more you."
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Body",
+      "default": "An instinct for simplicity. A feeling for texture. Discover pieces that find a place in your wardrobe, and stay."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Brand introduction"
+    }
+  ]
+}
+{% endschema %}

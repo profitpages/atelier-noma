@@ -1,0 +1,127 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero",
+      "settings": {}
+    },
+    "intro": {
+      "type": "intro",
+      "settings": {}
+    },
+    "collections": {
+      "type": "collection-cards",
+      "settings": {},
+      "blocks": {
+        "new": {
+          "type": "collection",
+          "settings": {
+            "heading": "New arrivals",
+            "fallback": "noma-new"
+          }
+        },
+        "essential": {
+          "type": "collection",
+          "settings": {
+            "heading": "The essentials",
+            "fallback": "noma-essentials"
+          }
+        },
+        "occasion": {
+          "type": "collection",
+          "settings": {
+            "heading": "After hours",
+            "fallback": "noma-occasion"
+          }
+        }
+      },
+      "block_order": [
+        "new",
+        "essential",
+        "occasion"
+      ]
+    },
+    "selected": {
+      "type": "featured-products",
+      "settings": {}
+    },
+    "seasonal": {
+      "type": "image-story",
+      "settings": {}
+    },
+    "bestsellers": {
+      "type": "featured-products",
+      "settings": {
+        "eyebrow": "Worn on repeat",
+        "heading": "Familiar favourites."
+      }
+    },
+    "story": {
+      "type": "image-story",
+      "settings": {
+        "fallback": "noma-studio",
+        "alt": "Hands sewing fabric in an atelier",
+        "eyebrow": "Our point of view",
+        "heading": "Designed with\na longer view.",
+        "text": "Thoughtful in line. Tactile in feel. Our approach begins with a simple idea: a wardrobe should feel like you.",
+        "button": "Explore our world",
+        "reverse": true
+      }
+    },
+    "journal": {
+      "type": "journal",
+      "settings": {}
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {}
+    },
+    "video_reviews": {
+      "type": "video-reviews",
+      "settings": {},
+      "blocks": {
+        "item1": {
+          "type": "review",
+          "settings": {
+            "fallback": "noma-hero"
+          }
+        },
+        "item2": {
+          "type": "review",
+          "settings": {
+            "fallback": "noma-trench"
+          }
+        },
+        "item3": {
+          "type": "review",
+          "settings": {
+            "fallback": "noma-dress"
+          }
+        },
+        "item4": {
+          "type": "review",
+          "settings": {
+            "fallback": "noma-essentials"
+          }
+        }
+      },
+      "block_order": [
+        "item1",
+        "item2",
+        "item3",
+        "item4"
+      ]
+    }
+  },
+  "order": [
+    "hero",
+    "intro",
+    "collections",
+    "selected",
+    "seasonal",
+    "bestsellers",
+    "story",
+    "journal",
+    "video_reviews",
+    "newsletter"
+  ]
+}

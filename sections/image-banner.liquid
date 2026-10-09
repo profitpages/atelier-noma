@@ -1,0 +1,135 @@
+<section class="campaign-banner position-{{ section.settings.position }}" style="--banner-height:{{ section.settings.height }}px;--banner-overlay:{{ section.settings.overlay | divided_by: 100.0 }}" aria-labelledby="BannerTitle-{{ section.id }}"><div class="campaign-image">{% render 'module-image', image: section.settings.image, fallback: section.settings.fallback, alt: section.settings.alt %}</div><div class="campaign-overlay"></div><div class="campaign-copy container"><span class="eyebrow">{{ section.settings.eyebrow | escape }}</span><h2 id="BannerTitle-{{ section.id }}">{{ section.settings.heading | escape }}</h2><div class="rte">{{ section.settings.text }}</div>{% if section.settings.button != blank and section.settings.link != blank %}<a class="btn" href="{{ section.settings.link }}">{{ section.settings.button | escape }}</a>{% endif %}</div></section>
+
+{% schema %}
+{
+  "name": "Campaign image banner",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "The seasonal edit"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "For the way days unfold."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Body",
+      "default": "<p>A personal rhythm. A fresh perspective.</p>"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "select",
+      "id": "fallback",
+      "label": "Bundled editorial",
+      "options": [
+        {
+          "value": "noma-trench",
+          "label": "Tailoring"
+        },
+        {
+          "value": "noma-hero",
+          "label": "Linen story"
+        },
+        {
+          "value": "noma-detail",
+          "label": "Texture"
+        },
+        {
+          "value": "noma-studio",
+          "label": "Craftsmanship"
+        },
+        {
+          "value": "noma-journal",
+          "label": "Wardrobe"
+        },
+        {
+          "value": "noma-essentials",
+          "label": "Everyday layers"
+        },
+        {
+          "value": "noma-knit",
+          "label": "Knit texture"
+        },
+        {
+          "value": "noma-bag",
+          "label": "Accessories"
+        }
+      ],
+      "default": "noma-trench"
+    },
+    {
+      "type": "text",
+      "id": "alt",
+      "label": "Image description",
+      "default": "Atelier Noma editorial"
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Link label"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link destination"
+    },
+    {
+      "type": "range",
+      "id": "height",
+      "label": "Desktop height",
+      "min": 360,
+      "max": 800,
+      "step": 40,
+      "unit": "px",
+      "default": 560
+    },
+    {
+      "type": "range",
+      "id": "overlay",
+      "label": "Image darkening",
+      "min": 0,
+      "max": 80,
+      "step": 5,
+      "unit": "%",
+      "default": 40
+    },
+    {
+      "type": "select",
+      "id": "position",
+      "label": "Content alignment",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        }
+      ],
+      "default": "left"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Campaign image banner"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  }
+}
+{% endschema %}
