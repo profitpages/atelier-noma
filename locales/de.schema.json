@@ -1,0 +1,1449 @@
+{
+  "sections": {
+    "benefits": {
+      "name": "Servicehinweise",
+      "blocks": {
+        "note": {
+          "name": "Servicehinweis",
+          "settings": {
+            "text": {
+              "label": "Text"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Servicehinweise"
+        }
+      }
+    },
+    "collection-cards": {
+      "name": "Kollektion-Geschichten",
+      "blocks": {
+        "collection": {
+          "name": "Kollektion",
+          "settings": {
+            "heading": {
+              "label": "Überschrift"
+            },
+            "collection": {
+              "label": "Kollektion"
+            },
+            "image": {
+              "label": "Redaktionelles Bild"
+            },
+            "fallback": {
+              "label": "Kombinierte Redaktion",
+              "options__1": {
+                "label": "Neu eingetroffen"
+              },
+              "options__2": {
+                "label": "Basics"
+              },
+              "options__3": {
+                "label": "Anlass"
+              }
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Kollektion-Geschichten"
+        }
+      }
+    },
+    "contact": {
+      "name": "Kontakt"
+    },
+    "customer-quotes": {
+      "name": "Kundenstimmen",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "scheme": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Elfenbein"
+          },
+          "options__2": {
+            "label": "Stein"
+          },
+          "options__3": {
+            "label": "Tinte"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        }
+      },
+      "blocks": {
+        "quote": {
+          "name": "Kundenstimme",
+          "settings": {
+            "quote": {
+              "label": "Kundenzitat"
+            },
+            "name": {
+              "label": "Kundenname"
+            },
+            "detail": {
+              "label": "Zusätzliche Details"
+            },
+            "rating": {
+              "label": "Sternebewertung (0 blendet Sterne aus)"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Kundenstimmen"
+        }
+      }
+    },
+    "faq": {
+      "name": "Fragen & Antworten",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "scheme": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Elfenbein"
+          },
+          "options__2": {
+            "label": "Stein"
+          },
+          "options__3": {
+            "label": "Tinte"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "open_first": {
+          "label": "Erste Antwort öffnen"
+        },
+        "button": {
+          "label": "Linktext"
+        },
+        "link": {
+          "label": "Linkziel"
+        }
+      },
+      "blocks": {
+        "question": {
+          "name": "Frage",
+          "settings": {
+            "question": {
+              "label": "Frage"
+            },
+            "answer": {
+              "label": "Antwort"
+            },
+            "page": {
+              "label": "Antwortseite (überschreibt den Text)"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Fragen & Antworten"
+        }
+      }
+    },
+    "featured-product": {
+      "name": "Hervorgehobenes Produkt",
+      "settings": {
+        "product": {
+          "label": "Produkt"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "fit": {
+          "label": "Passformhinweis"
+        },
+        "size_page": {
+          "label": "Größentabelle-Seite"
+        },
+        "header__5": {
+          "content": "Profit Pages-Erweiterungen"
+        },
+        "pp_qb": {
+          "label": "Mengenrabatte anzeigen",
+          "info": "Die Rabattstaffeln, die du unter Profit Pages → Bundle-Angebote eingerichtet hast. Wird bei Produkten ohne Regel ausgeblendet."
+        },
+        "pp_qb_heading": {
+          "label": "Überschrift für Mengenrabatte"
+        },
+        "pp_bundle": {
+          "label": "Zusammen gekauft anzeigen",
+          "info": "Das Bundle, das du unter Profit Pages → Bundle-Angebote eingerichtet hast. Wird bei Produkten ohne Bundle ausgeblendet."
+        },
+        "pp_bundle_heading": {
+          "label": "Überschrift für Zusammen gekauft"
+        }
+      },
+      "blocks": {
+        "accordion": {
+          "name": "Produktdetails",
+          "settings": {
+            "heading": {
+              "label": "Überschrift"
+            },
+            "content": {
+              "label": "Inhalt"
+            },
+            "page": {
+              "label": "Seite (überschreibt den Inhalt)"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Hervorgehobenes Produkt"
+        }
+      }
+    },
+    "featured-products": {
+      "name": "Ausgewählte Stücke",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "collection": {
+          "label": "Kollektion"
+        },
+        "limit": {
+          "label": "Anzuzeigende Produkte"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Ausgewählte Stücke"
+        }
+      }
+    },
+    "footer": {
+      "name": "Fußzeile",
+      "settings": {
+        "description": {
+          "label": "Markenbeschreibung"
+        }
+      },
+      "blocks": {
+        "menu": {
+          "name": "Menüspalte",
+          "settings": {
+            "heading": {
+              "label": "Überschrift"
+            },
+            "menu": {
+              "label": "Menü"
+            }
+          }
+        }
+      }
+    },
+    "header": {
+      "name": "Header",
+      "settings": {
+        "menu": {
+          "label": "Navigationsmenü"
+        },
+        "tagline": {
+          "label": "Untertitel des Schriftzugs"
+        },
+        "announcement": {
+          "label": "Ankündigung (zum Ausblenden leer lassen)"
+        }
+      }
+    },
+    "hero": {
+      "name": "Editorial hero",
+      "settings": {
+        "image": {
+          "label": "Kampagnenbild"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "description": {
+          "label": "Beschreibung"
+        },
+        "button": {
+          "label": "Button-Text"
+        },
+        "link": {
+          "label": "Button-Link"
+        },
+        "note": {
+          "label": "Bildunterschrift am Rand"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Editorial hero"
+        }
+      }
+    },
+    "image-banner": {
+      "name": "Kampagnenbild-Banner",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "text": {
+          "label": "Text"
+        },
+        "image": {
+          "label": "Bild"
+        },
+        "fallback": {
+          "label": "Kombinierte Redaktion",
+          "options__1": {
+            "label": "Maßschneiderei"
+          },
+          "options__2": {
+            "label": "Leinengeschichte"
+          },
+          "options__3": {
+            "label": "Textur"
+          },
+          "options__4": {
+            "label": "Handwerkskunst"
+          },
+          "options__5": {
+            "label": "Garderobe"
+          },
+          "options__6": {
+            "label": "Lagen für jeden Tag"
+          },
+          "options__7": {
+            "label": "Strickstruktur"
+          },
+          "options__8": {
+            "label": "Accessoires"
+          }
+        },
+        "alt": {
+          "label": "Bildbeschreibung"
+        },
+        "button": {
+          "label": "Linktext"
+        },
+        "link": {
+          "label": "Linkziel"
+        },
+        "height": {
+          "label": "Höhe auf dem Desktop"
+        },
+        "overlay": {
+          "label": "Bild abdunkeln"
+        },
+        "position": {
+          "label": "Inhaltsausrichtung",
+          "options__1": {
+            "label": "Links"
+          },
+          "options__2": {
+            "label": "Mitte"
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Kampagnenbild-Banner"
+        }
+      }
+    },
+    "image-story": {
+      "name": "Bild und Geschichte",
+      "settings": {
+        "image": {
+          "label": "Bild"
+        },
+        "fallback": {
+          "label": "Kombiniertes Bild",
+          "options__1": {
+            "label": "Maßschneiderei"
+          },
+          "options__2": {
+            "label": "Handwerkskunst"
+          },
+          "options__3": {
+            "label": "Textur"
+          },
+          "options__4": {
+            "label": "Garderobe"
+          },
+          "options__5": {
+            "label": "Lagen für jeden Tag"
+          }
+        },
+        "alt": {
+          "label": "Ersatz-Bildbeschreibung"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "text": {
+          "label": "Text"
+        },
+        "button": {
+          "label": "Linktext"
+        },
+        "link": {
+          "label": "Link"
+        },
+        "reverse": {
+          "label": "Bild rechts"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Bild und Geschichte"
+        }
+      }
+    },
+    "image-with-text": {
+      "name": "Bild mit Text",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "scheme": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Elfenbein"
+          },
+          "options__2": {
+            "label": "Stein"
+          },
+          "options__3": {
+            "label": "Tinte"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "image": {
+          "label": "Bild"
+        },
+        "fallback": {
+          "label": "Kombinierte Redaktion",
+          "options__1": {
+            "label": "Maßschneiderei"
+          },
+          "options__2": {
+            "label": "Leinengeschichte"
+          },
+          "options__3": {
+            "label": "Textur"
+          },
+          "options__4": {
+            "label": "Handwerkskunst"
+          },
+          "options__5": {
+            "label": "Garderobe"
+          },
+          "options__6": {
+            "label": "Lagen für jeden Tag"
+          },
+          "options__7": {
+            "label": "Strickstruktur"
+          },
+          "options__8": {
+            "label": "Accessoires"
+          }
+        },
+        "alt": {
+          "label": "Bildbeschreibung"
+        },
+        "text": {
+          "label": "Text"
+        },
+        "reverse": {
+          "label": "Bild rechts"
+        },
+        "ratio": {
+          "label": "Bildformat",
+          "options__1": {
+            "label": "Quadratisch"
+          },
+          "options__2": {
+            "label": "Hochformat"
+          },
+          "options__3": {
+            "label": "Querformat"
+          }
+        },
+        "button": {
+          "label": "Linktext"
+        },
+        "link": {
+          "label": "Linkziel"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Bild mit Text"
+        }
+      }
+    },
+    "intro": {
+      "name": "Markenvorstellung",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "text": {
+          "label": "Text"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Markenvorstellung"
+        }
+      }
+    },
+    "journal": {
+      "name": "Das Journal",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "blog": {
+          "label": "Blog"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Das Journal"
+        }
+      }
+    },
+    "logo-strip": {
+      "name": "Presse- und Partnerlogos",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "scheme": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Elfenbein"
+          },
+          "options__2": {
+            "label": "Stein"
+          },
+          "options__3": {
+            "label": "Tinte"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        }
+      },
+      "blocks": {
+        "logo": {
+          "name": "Logo",
+          "settings": {
+            "image": {
+              "label": "Logobild"
+            },
+            "alt": {
+              "label": "Name der Publikation oder des Partners"
+            },
+            "link": {
+              "label": "Link"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Presse- und Partnerlogos"
+        }
+      }
+    },
+    "main-404": {
+      "name": "Seite nicht gefunden"
+    },
+    "main-article": {
+      "name": "Journalartikel"
+    },
+    "main-blog": {
+      "name": "Journalübersicht"
+    },
+    "main-cart": {
+      "name": "Einkaufstasche"
+    },
+    "main-collection": {
+      "name": "Kollektion",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "description": {
+          "label": "Ersatzbeschreibung"
+        },
+        "image": {
+          "label": "Ersatzbild für Kollektion"
+        },
+        "menu": {
+          "label": "Kollektion-Kategorienmenü"
+        },
+        "show_filters": {
+          "label": "Shopify-Kollektionfilter anzeigen"
+        },
+        "per_page": {
+          "label": "Produkte pro Seite"
+        }
+      }
+    },
+    "main-list-collections": {
+      "name": "Alle Kollektionen"
+    },
+    "main-page": {
+      "name": "Seite"
+    },
+    "main-password": {
+      "name": "Demnächst verfügbar"
+    },
+    "main-product": {
+      "name": "Produktinformationen",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "fit": {
+          "label": "Passformhinweis"
+        },
+        "size_page": {
+          "label": "Größentabelle-Seite"
+        },
+        "header__4": {
+          "content": "Profit Pages-Erweiterungen"
+        },
+        "pp_qb": {
+          "label": "Mengenrabatte anzeigen",
+          "info": "Die Rabattstaffeln, die du unter Profit Pages → Bundle-Angebote eingerichtet hast. Wird bei Produkten ohne Regel ausgeblendet."
+        },
+        "pp_qb_heading": {
+          "label": "Überschrift für Mengenrabatte"
+        },
+        "pp_bundle": {
+          "label": "Zusammen gekauft anzeigen",
+          "info": "Das Bundle, das du unter Profit Pages → Bundle-Angebote eingerichtet hast. Wird bei Produkten ohne Bundle ausgeblendet."
+        },
+        "pp_bundle_heading": {
+          "label": "Überschrift für Zusammen gekauft"
+        }
+      },
+      "blocks": {
+        "accordion": {
+          "name": "Produktdetails",
+          "settings": {
+            "heading": {
+              "label": "Überschrift"
+            },
+            "content": {
+              "label": "Inhalt"
+            },
+            "page": {
+              "label": "Seite (überschreibt den Inhalt)"
+            }
+          }
+        },
+        "rating": {
+          "name": "Bewertungssterne",
+          "settings": {
+            "paragraph__1": {
+              "content": "Sterne werden nur angezeigt, wenn das Produkt echte Bewertungen hat (Profit Pages-Bewertungen oder eine Bewertungs-App)."
+            },
+            "show_count": {
+              "label": "Anzahl der Bewertungen anzeigen"
+            }
+          }
+        },
+        "benefit_list": {
+          "name": "Vorteile mit Emojis",
+          "settings": {
+            "source": {
+              "label": "Vorteile",
+              "options__1": {
+                "label": "Produkthighlights, sonst die Liste unten"
+              },
+              "options__2": {
+                "label": "Immer die Liste unten"
+              }
+            },
+            "items": {
+              "label": "Liste",
+              "info": "Eine pro Zeile. Beginne eine Zeile mit einem Emoji, um es als Symbol zu verwenden."
+            },
+            "marker": {
+              "label": "Symbol",
+              "options__1": {
+                "label": "Emoji am Zeilenanfang"
+              },
+              "options__2": {
+                "label": "Häkchen"
+              },
+              "options__3": {
+                "label": "Punkt"
+              }
+            }
+          }
+        },
+        "urgency": {
+          "name": "Dringlichkeitstext",
+          "settings": {
+            "paragraph__1": {
+              "content": "Nur echte Dringlichkeit: ein Countdown bis zum täglichen Versandannahmeschluss oder deine eigene zutreffende Zeile. Erfinde keine Lagerbestände oder Besucherzahlen."
+            },
+            "mode": {
+              "label": "Anzeigen",
+              "options__1": {
+                "label": "Countdown bis zum Versandannahmeschluss"
+              },
+              "options__2": {
+                "label": "Meine eigene Zeile"
+              }
+            },
+            "cutoff_hour": {
+              "label": "Versandannahmeschluss (Ladenzeit, Stunde)"
+            },
+            "weekdays_only": {
+              "label": "Versand nur an Werktagen"
+            },
+            "before_text": {
+              "label": "Vor dem Annahmeschluss",
+              "info": "[time] wird zum Countdown."
+            },
+            "after_text": {
+              "label": "Nach dem Annahmeschluss"
+            },
+            "text": {
+              "label": "Meine eigene Zeile"
+            },
+            "icon": {
+              "label": "Symbol",
+              "options__1": {
+                "label": "Uhr"
+              },
+              "options__2": {
+                "label": "Lieferung"
+              },
+              "options__3": {
+                "label": "Box"
+              },
+              "options__4": {
+                "label": "Blitz"
+              },
+              "options__5": {
+                "label": "Geschenk"
+              },
+              "options__6": {
+                "label": "Funkeln"
+              }
+            }
+          }
+        },
+        "discount_code": {
+          "name": "Anklickbarer Rabatt",
+          "settings": {
+            "paragraph__1": {
+              "content": "Erstelle den Rabattcode zuerst im Shopify-Adminbereich unter „Rabatte“. Durch Tippen auf die Schaltfläche wird der Code kopiert und beim Checkout angewendet."
+            },
+            "code": {
+              "label": "Rabattcode"
+            },
+            "title": {
+              "label": "Titel"
+            },
+            "text": {
+              "label": "Linie"
+            },
+            "button_label": {
+              "label": "Button-Text"
+            },
+            "applied_label": {
+              "label": "Bestätigungslabel"
+            }
+          }
+        },
+        "checkpoints": {
+          "name": "Versandstationen",
+          "settings": {
+            "paragraph__1": {
+              "content": "Die Tage werden ab heute in der Zeitzone deines Shops gezählt. Gib deine tatsächlichen Versand- und Lieferzeiten an."
+            },
+            "ship_days": {
+              "label": "Tage bis zum Versand"
+            },
+            "min_days": {
+              "label": "Zustellung nach mindestens (Tagen)"
+            },
+            "max_days": {
+              "label": "Zustellung nach höchstens (Tagen)"
+            },
+            "skip_weekends": {
+              "label": "Nur Werktage zählen"
+            },
+            "ordered_label": {
+              "label": "Erster Schritt"
+            },
+            "shipped_label": {
+              "label": "Zweiter Schritt"
+            },
+            "delivered_label": {
+              "label": "Dritter Schritt"
+            }
+          }
+        }
+      }
+    },
+    "main-search": {
+      "name": "Suchergebnisse"
+    },
+    "multicolumn": {
+      "name": "Mehrspaltige Vorteile",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "scheme": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Elfenbein"
+          },
+          "options__2": {
+            "label": "Stein"
+          },
+          "options__3": {
+            "label": "Tinte"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "columns": {
+          "label": "Spalten auf dem Desktop"
+        },
+        "show_images": {
+          "label": "Bilder anzeigen"
+        },
+        "ratio": {
+          "label": "Bildformat",
+          "options__1": {
+            "label": "Querformat"
+          },
+          "options__2": {
+            "label": "Quadratisch"
+          },
+          "options__3": {
+            "label": "Hochformat"
+          }
+        }
+      },
+      "blocks": {
+        "column": {
+          "name": "Vorteilsspalte",
+          "settings": {
+            "image": {
+              "label": "Bild"
+            },
+            "fallback": {
+              "label": "Kombinierte Redaktion",
+              "options__1": {
+                "label": "Maßschneiderei"
+              },
+              "options__2": {
+                "label": "Leinengeschichte"
+              },
+              "options__3": {
+                "label": "Textur"
+              },
+              "options__4": {
+                "label": "Handwerkskunst"
+              },
+              "options__5": {
+                "label": "Garderobe"
+              },
+              "options__6": {
+                "label": "Lagen für jeden Tag"
+              },
+              "options__7": {
+                "label": "Strickstruktur"
+              },
+              "options__8": {
+                "label": "Accessoires"
+              }
+            },
+            "alt": {
+              "label": "Bildbeschreibung"
+            },
+            "heading": {
+              "label": "Überschrift"
+            },
+            "text": {
+              "label": "Text"
+            },
+            "button": {
+              "label": "Linktext"
+            },
+            "link": {
+              "label": "Linkziel"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Mehrspaltige Vorteile"
+        }
+      }
+    },
+    "multirow": {
+      "name": "Multirow stories",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "scheme": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Elfenbein"
+          },
+          "options__2": {
+            "label": "Stein"
+          },
+          "options__3": {
+            "label": "Tinte"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "alternate": {
+          "label": "Bildpositionen abwechseln"
+        }
+      },
+      "blocks": {
+        "row": {
+          "name": "Geschichtenzeile",
+          "settings": {
+            "image": {
+              "label": "Bild"
+            },
+            "fallback": {
+              "label": "Kombinierte Redaktion",
+              "options__1": {
+                "label": "Maßschneiderei"
+              },
+              "options__2": {
+                "label": "Leinengeschichte"
+              },
+              "options__3": {
+                "label": "Textur"
+              },
+              "options__4": {
+                "label": "Handwerkskunst"
+              },
+              "options__5": {
+                "label": "Garderobe"
+              },
+              "options__6": {
+                "label": "Lagen für jeden Tag"
+              },
+              "options__7": {
+                "label": "Strickstruktur"
+              },
+              "options__8": {
+                "label": "Accessoires"
+              }
+            },
+            "alt": {
+              "label": "Bildbeschreibung"
+            },
+            "eyebrow": {
+              "label": "Dachzeile"
+            },
+            "heading": {
+              "label": "Überschrift"
+            },
+            "text": {
+              "label": "Text"
+            },
+            "button": {
+              "label": "Linktext"
+            },
+            "link": {
+              "label": "Linkziel"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Multirow stories"
+        }
+      }
+    },
+    "newsletter": {
+      "name": "Notizen von Noma",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "description": {
+          "label": "Beschreibung"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Notizen von Noma"
+        }
+      }
+    },
+    "pp-cart-extras": {
+      "name": "Warenkorb-Erweiterungen"
+    },
+    "pp-reviews": {
+      "name": "Produktbewertungen",
+      "settings": {
+        "heading": {
+          "label": "Überschrift"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Produktbewertungen"
+        }
+      }
+    },
+    "product-recommendations": {
+      "name": "Passende Teile",
+      "settings": {
+        "heading": {
+          "label": "Überschrift"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Passende Teile"
+        }
+      }
+    },
+    "rich-text": {
+      "name": "Markenstatement",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "scheme": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Elfenbein"
+          },
+          "options__2": {
+            "label": "Stein"
+          },
+          "options__3": {
+            "label": "Tinte"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "text": {
+          "label": "Text"
+        },
+        "alignment": {
+          "label": "Textausrichtung",
+          "options__1": {
+            "label": "Links"
+          },
+          "options__2": {
+            "label": "Mitte"
+          }
+        },
+        "button": {
+          "label": "Linktext"
+        },
+        "link": {
+          "label": "Linkziel"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Markenstatement"
+        }
+      }
+    },
+    "shoppable-lookbook": {
+      "name": "Kaufbarer Lookbook",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "scheme": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Elfenbein"
+          },
+          "options__2": {
+            "label": "Stein"
+          },
+          "options__3": {
+            "label": "Tinte"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        }
+      },
+      "blocks": {
+        "look": {
+          "name": "Kaufbarer Look",
+          "settings": {
+            "image": {
+              "label": "Bild"
+            },
+            "fallback": {
+              "label": "Kombinierte Redaktion",
+              "options__1": {
+                "label": "Maßschneiderei"
+              },
+              "options__2": {
+                "label": "Leinengeschichte"
+              },
+              "options__3": {
+                "label": "Textur"
+              },
+              "options__4": {
+                "label": "Handwerkskunst"
+              },
+              "options__5": {
+                "label": "Garderobe"
+              },
+              "options__6": {
+                "label": "Lagen für jeden Tag"
+              },
+              "options__7": {
+                "label": "Strickstruktur"
+              },
+              "options__8": {
+                "label": "Accessoires"
+              }
+            },
+            "alt": {
+              "label": "Bildbeschreibung"
+            },
+            "eyebrow": {
+              "label": "Dachzeile"
+            },
+            "heading": {
+              "label": "Looktitel"
+            },
+            "text": {
+              "label": "Styling-Tipp"
+            },
+            "product_1": {
+              "label": "Erstes Produkt"
+            },
+            "product_2": {
+              "label": "Zweites Produkt"
+            },
+            "product_3": {
+              "label": "Drittes Produkt"
+            },
+            "button": {
+              "label": "Linktext"
+            },
+            "link": {
+              "label": "Linkziel"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Kaufbarer Lookbook"
+        }
+      }
+    },
+    "video-reviews": {
+      "name": "Portrait video reviews",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "scheme": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Elfenbein"
+          },
+          "options__2": {
+            "label": "Stein"
+          },
+          "options__3": {
+            "label": "Tinte"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "hint": {
+          "label": "Titel der Leiste"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "Video-Bewertung",
+          "settings": {
+            "video": {
+              "label": "Kundenvideo"
+            },
+            "poster": {
+              "label": "Titelbild (optional)"
+            },
+            "fallback": {
+              "label": "Platzhalter im Editor",
+              "options__1": {
+                "label": "Leinen"
+              },
+              "options__2": {
+                "label": "Maßschneiderei"
+              },
+              "options__3": {
+                "label": "Kleid"
+              },
+              "options__4": {
+                "label": "Für jeden Tag"
+              }
+            },
+            "title": {
+              "label": "Barrierefreier Videotitel"
+            },
+            "name": {
+              "label": "Name des Kunden oder Creators"
+            },
+            "quote": {
+              "label": "Kundenzitat"
+            },
+            "rating": {
+              "label": "Sternebewertung (0 blendet Sterne aus)"
+            },
+            "product": {
+              "label": "Hervorgehobenes Produkt"
+            },
+            "captions": {
+              "label": "URL der Untertiteldatei (.vtt)"
+            },
+            "transcript": {
+              "label": "Videotranskript"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Portrait video reviews"
+        }
+      }
+    }
+  },
+  "settings_schema": {
+    "brand_identity": {
+      "name": "Markenidentität",
+      "settings": {
+        "brand_name": {
+          "label": "Markenname",
+          "info": "Lass das Feld leer, um deinen Shopnamen zu verwenden."
+        },
+        "logo": {
+          "label": "Logo (optional)"
+        },
+        "favicon": {
+          "label": "Favicon"
+        },
+        "instagram_url": {
+          "label": "Instagram-URL"
+        },
+        "pinterest_url": {
+          "label": "Pinterest-URL"
+        }
+      }
+    },
+    "palette": {
+      "name": "Farbpalette",
+      "settings": {
+        "color_background": {
+          "label": "Elfenbeinfarbener Hintergrund"
+        },
+        "color_text": {
+          "label": "Tintenschwarzer Text"
+        },
+        "color_accent": {
+          "label": "Bronzefarbener Akzent"
+        },
+        "color_surface": {
+          "label": "Steinoberflächen"
+        },
+        "color_border": {
+          "label": "Rahmen"
+        }
+      }
+    },
+    "product_images": {
+      "name": "Produktbilder",
+      "settings": {
+        "card_ratio": {
+          "label": "Seitenverhältnis des Kartenbilds",
+          "options__1": {
+            "label": "An Bild anpassen"
+          },
+          "options__2": {
+            "label": "Quadratisch"
+          },
+          "options__3": {
+            "label": "Hochformat"
+          }
+        },
+        "card_image_fit": {
+          "label": "Passform des Kartenbilds",
+          "options__1": {
+            "label": "Ganzes Bild anzeigen"
+          },
+          "options__2": {
+            "label": "Rahmen füllen (zuschneiden)"
+          }
+        },
+        "product_image_fit": {
+          "label": "Passform der Produktgaleriebilder",
+          "options__1": {
+            "label": "Ganzes Bild anzeigen"
+          },
+          "options__2": {
+            "label": "Rahmen füllen (zuschneiden)"
+          },
+          "options__3": {
+            "label": "An Bild anpassen"
+          }
+        }
+      }
+    }
+  }
+}

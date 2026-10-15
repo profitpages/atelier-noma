@@ -2,46 +2,46 @@
 
 {% schema %}
 {
-  "name": "Collection stories",
+  "name": "t:sections.collection-cards.name",
   "settings": [],
   "max_blocks": 3,
   "blocks": [
     {
       "type": "collection",
-      "name": "Collection",
+      "name": "t:sections.collection-cards.blocks.collection.name",
       "settings": [
         {
           "type": "text",
           "id": "heading",
-          "label": "Heading",
+          "label": "t:sections.collection-cards.blocks.collection.settings.heading.label",
           "default": "New arrivals"
         },
         {
           "type": "collection",
           "id": "collection",
-          "label": "Collection"
+          "label": "t:sections.collection-cards.blocks.collection.settings.collection.label"
         },
         {
           "type": "image_picker",
           "id": "image",
-          "label": "Editorial image"
+          "label": "t:sections.collection-cards.blocks.collection.settings.image.label"
         },
         {
           "type": "select",
           "id": "fallback",
-          "label": "Bundled editorial",
+          "label": "t:sections.collection-cards.blocks.collection.settings.fallback.label",
           "options": [
             {
               "value": "noma-new",
-              "label": "New arrivals"
+              "label": "t:sections.collection-cards.blocks.collection.settings.fallback.options__1.label"
             },
             {
               "value": "noma-essentials",
-              "label": "Essentials"
+              "label": "t:sections.collection-cards.blocks.collection.settings.fallback.options__2.label"
             },
             {
               "value": "noma-occasion",
-              "label": "Occasion"
+              "label": "t:sections.collection-cards.blocks.collection.settings.fallback.options__3.label"
             }
           ],
           "default": "noma-new"
@@ -51,7 +51,7 @@
   ],
   "presets": [
     {
-      "name": "Collection stories"
+      "name": "t:sections.collection-cards.presets.presets__1.name"
     }
   ]
 }

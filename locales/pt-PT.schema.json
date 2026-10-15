@@ -1,0 +1,1449 @@
+{
+  "sections": {
+    "benefits": {
+      "name": "Notas de serviço",
+      "blocks": {
+        "note": {
+          "name": "Nota de serviço",
+          "settings": {
+            "text": {
+              "label": "Texto"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Notas de serviço"
+        }
+      }
+    },
+    "collection-cards": {
+      "name": "Histórias de coleções",
+      "blocks": {
+        "collection": {
+          "name": "Coleção",
+          "settings": {
+            "heading": {
+              "label": "Título"
+            },
+            "collection": {
+              "label": "Coleção"
+            },
+            "image": {
+              "label": "Imagem editorial"
+            },
+            "fallback": {
+              "label": "Editorial em conjunto",
+              "options__1": {
+                "label": "Novidades"
+              },
+              "options__2": {
+                "label": "Essenciais"
+              },
+              "options__3": {
+                "label": "Ocasião"
+              }
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Histórias de coleções"
+        }
+      }
+    },
+    "contact": {
+      "name": "Contato"
+    },
+    "customer-quotes": {
+      "name": "Notas de clientes",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introdução"
+        },
+        "scheme": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Marfim"
+          },
+          "options__2": {
+            "label": "Pedra"
+          },
+          "options__3": {
+            "label": "Tinta"
+          }
+        },
+        "padding_top": {
+          "label": "Espaçamento superior"
+        },
+        "padding_bottom": {
+          "label": "Espaçamento inferior"
+        }
+      },
+      "blocks": {
+        "quote": {
+          "name": "Nota de cliente",
+          "settings": {
+            "quote": {
+              "label": "Depoimento de cliente"
+            },
+            "name": {
+              "label": "Nome do cliente"
+            },
+            "detail": {
+              "label": "Detalhe adicional"
+            },
+            "rating": {
+              "label": "Avaliação em estrelas (0 oculta as estrelas)"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Notas de clientes"
+        }
+      }
+    },
+    "faq": {
+      "name": "Perguntas e respostas",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introdução"
+        },
+        "scheme": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Marfim"
+          },
+          "options__2": {
+            "label": "Pedra"
+          },
+          "options__3": {
+            "label": "Tinta"
+          }
+        },
+        "padding_top": {
+          "label": "Espaçamento superior"
+        },
+        "padding_bottom": {
+          "label": "Espaçamento inferior"
+        },
+        "open_first": {
+          "label": "Abrir a primeira resposta"
+        },
+        "button": {
+          "label": "Texto do link"
+        },
+        "link": {
+          "label": "Destino do link"
+        }
+      },
+      "blocks": {
+        "question": {
+          "name": "Pergunta",
+          "settings": {
+            "question": {
+              "label": "Pergunta"
+            },
+            "answer": {
+              "label": "Resposta"
+            },
+            "page": {
+              "label": "Página da resposta (substitui o texto)"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Perguntas e respostas"
+        }
+      }
+    },
+    "featured-product": {
+      "name": "Produto em destaque",
+      "settings": {
+        "product": {
+          "label": "Produto"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "fit": {
+          "label": "Fit note"
+        },
+        "size_page": {
+          "label": "Página do guia de tamanhos"
+        },
+        "header__5": {
+          "content": "Complementos do Profit Pages"
+        },
+        "pp_qb": {
+          "label": "Mostrar descontos por quantidade",
+          "info": "Os níveis que você configurou em Profit Pages → Bundle Offers. Ocultos em produtos sem uma regra."
+        },
+        "pp_qb_heading": {
+          "label": "Título dos descontos por quantidade"
+        },
+        "pp_bundle": {
+          "label": "Mostrar comprados juntos",
+          "info": "O pacote que você configurou em Profit Pages → Bundle Offers. Oculto em produtos sem um pacote."
+        },
+        "pp_bundle_heading": {
+          "label": "Título de comprados juntos"
+        }
+      },
+      "blocks": {
+        "accordion": {
+          "name": "Detalhes do produto",
+          "settings": {
+            "heading": {
+              "label": "Título"
+            },
+            "content": {
+              "label": "Conteúdo"
+            },
+            "page": {
+              "label": "Página (substitui o conteúdo)"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Produto em destaque"
+        }
+      }
+    },
+    "featured-products": {
+      "name": "Peças selecionadas",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "collection": {
+          "label": "Coleção"
+        },
+        "limit": {
+          "label": "Produtos para exibir"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Peças selecionadas"
+        }
+      }
+    },
+    "footer": {
+      "name": "Rodapé",
+      "settings": {
+        "description": {
+          "label": "Descrição da marca"
+        }
+      },
+      "blocks": {
+        "menu": {
+          "name": "Coluna do menu",
+          "settings": {
+            "heading": {
+              "label": "Título"
+            },
+            "menu": {
+              "label": "Menu"
+            }
+          }
+        }
+      }
+    },
+    "header": {
+      "name": "Cabeçalho",
+      "settings": {
+        "menu": {
+          "label": "Menu de navegação"
+        },
+        "tagline": {
+          "label": "Subtítulo do logotipo"
+        },
+        "announcement": {
+          "label": "Aviso (deixe em branco para ocultar)"
+        }
+      }
+    },
+    "hero": {
+      "name": "Destaque editorial",
+      "settings": {
+        "image": {
+          "label": "Imagem da campanha"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "description": {
+          "label": "Descrição"
+        },
+        "button": {
+          "label": "Texto do botão"
+        },
+        "link": {
+          "label": "Link do botão"
+        },
+        "note": {
+          "label": "Legenda na borda"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Destaque editorial"
+        }
+      }
+    },
+    "image-banner": {
+      "name": "Campaign image banner",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "text": {
+          "label": "Corpo"
+        },
+        "image": {
+          "label": "Imagem"
+        },
+        "fallback": {
+          "label": "Editorial em conjunto",
+          "options__1": {
+            "label": "Alfaiataria"
+          },
+          "options__2": {
+            "label": "História do linho"
+          },
+          "options__3": {
+            "label": "Textura"
+          },
+          "options__4": {
+            "label": "Artesanato"
+          },
+          "options__5": {
+            "label": "Guarda-roupa"
+          },
+          "options__6": {
+            "label": "Sobreposições para o dia a dia"
+          },
+          "options__7": {
+            "label": "Textura de tricô"
+          },
+          "options__8": {
+            "label": "Acessórios"
+          }
+        },
+        "alt": {
+          "label": "Descrição da imagem"
+        },
+        "button": {
+          "label": "Texto do link"
+        },
+        "link": {
+          "label": "Destino do link"
+        },
+        "height": {
+          "label": "Altura no computador"
+        },
+        "overlay": {
+          "label": "Escurecimento da imagem"
+        },
+        "position": {
+          "label": "Alinhamento do conteúdo",
+          "options__1": {
+            "label": "À esquerda"
+          },
+          "options__2": {
+            "label": "Centralizado"
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Campaign image banner"
+        }
+      }
+    },
+    "image-story": {
+      "name": "Imagem e história",
+      "settings": {
+        "image": {
+          "label": "Imagem"
+        },
+        "fallback": {
+          "label": "Imagem em conjunto",
+          "options__1": {
+            "label": "Alfaiataria"
+          },
+          "options__2": {
+            "label": "Artesanato"
+          },
+          "options__3": {
+            "label": "Textura"
+          },
+          "options__4": {
+            "label": "Guarda-roupa"
+          },
+          "options__5": {
+            "label": "Sobreposições para o dia a dia"
+          }
+        },
+        "alt": {
+          "label": "Descrição de imagem alternativa"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "text": {
+          "label": "Corpo"
+        },
+        "button": {
+          "label": "Texto do link"
+        },
+        "link": {
+          "label": "Link"
+        },
+        "reverse": {
+          "label": "Imagem à direita"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Imagem e história"
+        }
+      }
+    },
+    "image-with-text": {
+      "name": "Imagem com texto",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introdução"
+        },
+        "scheme": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Marfim"
+          },
+          "options__2": {
+            "label": "Pedra"
+          },
+          "options__3": {
+            "label": "Tinta"
+          }
+        },
+        "padding_top": {
+          "label": "Espaçamento superior"
+        },
+        "padding_bottom": {
+          "label": "Espaçamento inferior"
+        },
+        "image": {
+          "label": "Imagem"
+        },
+        "fallback": {
+          "label": "Editorial em conjunto",
+          "options__1": {
+            "label": "Alfaiataria"
+          },
+          "options__2": {
+            "label": "História do linho"
+          },
+          "options__3": {
+            "label": "Textura"
+          },
+          "options__4": {
+            "label": "Artesanato"
+          },
+          "options__5": {
+            "label": "Guarda-roupa"
+          },
+          "options__6": {
+            "label": "Sobreposições para o dia a dia"
+          },
+          "options__7": {
+            "label": "Textura de tricô"
+          },
+          "options__8": {
+            "label": "Acessórios"
+          }
+        },
+        "alt": {
+          "label": "Descrição da imagem"
+        },
+        "text": {
+          "label": "Corpo"
+        },
+        "reverse": {
+          "label": "Imagem à direita"
+        },
+        "ratio": {
+          "label": "Proporções da imagem",
+          "options__1": {
+            "label": "Quadrado"
+          },
+          "options__2": {
+            "label": "Retrato"
+          },
+          "options__3": {
+            "label": "Paisagem"
+          }
+        },
+        "button": {
+          "label": "Texto do link"
+        },
+        "link": {
+          "label": "Destino do link"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Imagem com texto"
+        }
+      }
+    },
+    "intro": {
+      "name": "Apresentação da marca",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "text": {
+          "label": "Corpo"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Apresentação da marca"
+        }
+      }
+    },
+    "journal": {
+      "name": "O diário",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "blog": {
+          "label": "Blog"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "O diário"
+        }
+      }
+    },
+    "logo-strip": {
+      "name": "Press & partner logos",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introdução"
+        },
+        "scheme": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Marfim"
+          },
+          "options__2": {
+            "label": "Pedra"
+          },
+          "options__3": {
+            "label": "Tinta"
+          }
+        },
+        "padding_top": {
+          "label": "Espaçamento superior"
+        },
+        "padding_bottom": {
+          "label": "Espaçamento inferior"
+        }
+      },
+      "blocks": {
+        "logo": {
+          "name": "Logotipo",
+          "settings": {
+            "image": {
+              "label": "Imagem do logotipo"
+            },
+            "alt": {
+              "label": "Nome da publicação ou do parceiro"
+            },
+            "link": {
+              "label": "Link"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Press & partner logos"
+        }
+      }
+    },
+    "main-404": {
+      "name": "Página não encontrada"
+    },
+    "main-article": {
+      "name": "Artigo do diário"
+    },
+    "main-blog": {
+      "name": "Lista do diário"
+    },
+    "main-cart": {
+      "name": "Sacola de compras"
+    },
+    "main-collection": {
+      "name": "Coleção",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "description": {
+          "label": "Descrição alternativa"
+        },
+        "image": {
+          "label": "Imagem alternativa da coleção"
+        },
+        "menu": {
+          "label": "Menu de categorias da coleção"
+        },
+        "show_filters": {
+          "label": "Mostrar filtros da coleção do Shopify"
+        },
+        "per_page": {
+          "label": "Produtos por página"
+        }
+      }
+    },
+    "main-list-collections": {
+      "name": "Todas as coleções"
+    },
+    "main-page": {
+      "name": "Página"
+    },
+    "main-password": {
+      "name": "Em breve"
+    },
+    "main-product": {
+      "name": "Informações do produto",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "fit": {
+          "label": "Fit note"
+        },
+        "size_page": {
+          "label": "Página do guia de tamanhos"
+        },
+        "header__4": {
+          "content": "Complementos do Profit Pages"
+        },
+        "pp_qb": {
+          "label": "Mostrar descontos por quantidade",
+          "info": "Os níveis que você configurou em Profit Pages → Bundle Offers. Ocultos em produtos sem uma regra."
+        },
+        "pp_qb_heading": {
+          "label": "Título dos descontos por quantidade"
+        },
+        "pp_bundle": {
+          "label": "Mostrar comprados juntos",
+          "info": "O pacote que você configurou em Profit Pages → Bundle Offers. Oculto em produtos sem um pacote."
+        },
+        "pp_bundle_heading": {
+          "label": "Título de comprados juntos"
+        }
+      },
+      "blocks": {
+        "accordion": {
+          "name": "Detalhes do produto",
+          "settings": {
+            "heading": {
+              "label": "Título"
+            },
+            "content": {
+              "label": "Conteúdo"
+            },
+            "page": {
+              "label": "Página (substitui o conteúdo)"
+            }
+          }
+        },
+        "rating": {
+          "name": "Estrelas de avaliação",
+          "settings": {
+            "paragraph__1": {
+              "content": "As estrelas aparecem apenas quando o produto tem avaliações reais (avaliações do Profit Pages ou de um app de avaliações)."
+            },
+            "show_count": {
+              "label": "Mostrar o número de avaliações"
+            }
+          }
+        },
+        "benefit_list": {
+          "name": "Benefícios com emojis",
+          "settings": {
+            "source": {
+              "label": "Benefícios",
+              "options__1": {
+                "label": "Destaques do produto; caso contrário, use a lista abaixo"
+              },
+              "options__2": {
+                "label": "Sempre a lista abaixo"
+              }
+            },
+            "items": {
+              "label": "Lista",
+              "info": "Um por linha. Comece a linha com um emoji para usá-lo como marcador."
+            },
+            "marker": {
+              "label": "Marcador",
+              "options__1": {
+                "label": "Emoji no início da linha"
+              },
+              "options__2": {
+                "label": "Marca de seleção"
+              },
+              "options__3": {
+                "label": "Ponto"
+              }
+            }
+          }
+        },
+        "urgency": {
+          "name": "Texto de urgência",
+          "settings": {
+            "paragraph__1": {
+              "content": "Use apenas urgência real: uma contagem regressiva até o horário limite diário de envio ou uma frase verdadeira sua. Nunca invente quantidade em estoque ou número de visitantes."
+            },
+            "mode": {
+              "label": "Mostrar",
+              "options__1": {
+                "label": "Contagem regressiva até o horário limite de envio"
+              },
+              "options__2": {
+                "label": "Minha própria frase"
+              }
+            },
+            "cutoff_hour": {
+              "label": "Horário limite de envio (horário da loja)"
+            },
+            "weekdays_only": {
+              "label": "Envie apenas em dias úteis"
+            },
+            "before_text": {
+              "label": "Antes do horário limite",
+              "info": "[time] vira a contagem regressiva."
+            },
+            "after_text": {
+              "label": "Depois do horário limite"
+            },
+            "text": {
+              "label": "Minha própria frase"
+            },
+            "icon": {
+              "label": "Ícone",
+              "options__1": {
+                "label": "Relógio"
+              },
+              "options__2": {
+                "label": "Entrega"
+              },
+              "options__3": {
+                "label": "Caixa"
+              },
+              "options__4": {
+                "label": "Raio"
+              },
+              "options__5": {
+                "label": "Presente"
+              },
+              "options__6": {
+                "label": "Brilho"
+              }
+            }
+          }
+        },
+        "discount_code": {
+          "name": "Desconto clicável",
+          "settings": {
+            "paragraph__1": {
+              "content": "Crie o código primeiro em Shopify admin › Descontos. Ao tocar no botão, o código é copiado e aplicado ao checkout."
+            },
+            "code": {
+              "label": "Código de desconto"
+            },
+            "title": {
+              "label": "Título"
+            },
+            "text": {
+              "label": "Linha"
+            },
+            "button_label": {
+              "label": "Texto do botão"
+            },
+            "applied_label": {
+              "label": "Rótulo de aplicado"
+            }
+          }
+        },
+        "checkpoints": {
+          "name": "Etapas de envio",
+          "settings": {
+            "paragraph__1": {
+              "content": "As datas são calculadas a partir de hoje, no fuso horário da sua loja. Defina os prazos reais de expedição e entrega."
+            },
+            "ship_days": {
+              "label": "Dias até o envio"
+            },
+            "min_days": {
+              "label": "Entregue após pelo menos (dias)"
+            },
+            "max_days": {
+              "label": "Entregue após no máximo (dias)"
+            },
+            "skip_weekends": {
+              "label": "Contar apenas dias úteis"
+            },
+            "ordered_label": {
+              "label": "Primeira etapa"
+            },
+            "shipped_label": {
+              "label": "Segunda etapa"
+            },
+            "delivered_label": {
+              "label": "Terceira etapa"
+            }
+          }
+        }
+      }
+    },
+    "main-search": {
+      "name": "Resultados da pesquisa"
+    },
+    "multicolumn": {
+      "name": "Multicolumn features",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introdução"
+        },
+        "scheme": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Marfim"
+          },
+          "options__2": {
+            "label": "Pedra"
+          },
+          "options__3": {
+            "label": "Tinta"
+          }
+        },
+        "padding_top": {
+          "label": "Espaçamento superior"
+        },
+        "padding_bottom": {
+          "label": "Espaçamento inferior"
+        },
+        "columns": {
+          "label": "Colunas no computador"
+        },
+        "show_images": {
+          "label": "Mostrar imagens"
+        },
+        "ratio": {
+          "label": "Proporções da imagem",
+          "options__1": {
+            "label": "Paisagem"
+          },
+          "options__2": {
+            "label": "Quadrado"
+          },
+          "options__3": {
+            "label": "Retrato"
+          }
+        }
+      },
+      "blocks": {
+        "column": {
+          "name": "Coluna de recursos",
+          "settings": {
+            "image": {
+              "label": "Imagem"
+            },
+            "fallback": {
+              "label": "Editorial em conjunto",
+              "options__1": {
+                "label": "Alfaiataria"
+              },
+              "options__2": {
+                "label": "História do linho"
+              },
+              "options__3": {
+                "label": "Textura"
+              },
+              "options__4": {
+                "label": "Artesanato"
+              },
+              "options__5": {
+                "label": "Guarda-roupa"
+              },
+              "options__6": {
+                "label": "Sobreposições para o dia a dia"
+              },
+              "options__7": {
+                "label": "Textura de tricô"
+              },
+              "options__8": {
+                "label": "Acessórios"
+              }
+            },
+            "alt": {
+              "label": "Descrição da imagem"
+            },
+            "heading": {
+              "label": "Título"
+            },
+            "text": {
+              "label": "Corpo"
+            },
+            "button": {
+              "label": "Texto do link"
+            },
+            "link": {
+              "label": "Destino do link"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Multicolumn features"
+        }
+      }
+    },
+    "multirow": {
+      "name": "Multirow stories",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introdução"
+        },
+        "scheme": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Marfim"
+          },
+          "options__2": {
+            "label": "Pedra"
+          },
+          "options__3": {
+            "label": "Tinta"
+          }
+        },
+        "padding_top": {
+          "label": "Espaçamento superior"
+        },
+        "padding_bottom": {
+          "label": "Espaçamento inferior"
+        },
+        "alternate": {
+          "label": "Alternar posição das imagens"
+        }
+      },
+      "blocks": {
+        "row": {
+          "name": "Linha de história",
+          "settings": {
+            "image": {
+              "label": "Imagem"
+            },
+            "fallback": {
+              "label": "Editorial em conjunto",
+              "options__1": {
+                "label": "Alfaiataria"
+              },
+              "options__2": {
+                "label": "História do linho"
+              },
+              "options__3": {
+                "label": "Textura"
+              },
+              "options__4": {
+                "label": "Artesanato"
+              },
+              "options__5": {
+                "label": "Guarda-roupa"
+              },
+              "options__6": {
+                "label": "Sobreposições para o dia a dia"
+              },
+              "options__7": {
+                "label": "Textura de tricô"
+              },
+              "options__8": {
+                "label": "Acessórios"
+              }
+            },
+            "alt": {
+              "label": "Descrição da imagem"
+            },
+            "eyebrow": {
+              "label": "Antetítulo"
+            },
+            "heading": {
+              "label": "Título"
+            },
+            "text": {
+              "label": "Corpo"
+            },
+            "button": {
+              "label": "Texto do link"
+            },
+            "link": {
+              "label": "Destino do link"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Multirow stories"
+        }
+      }
+    },
+    "newsletter": {
+      "name": "Notas da Noma",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "description": {
+          "label": "Descrição"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Notas da Noma"
+        }
+      }
+    },
+    "pp-cart-extras": {
+      "name": "Complementos do carrinho"
+    },
+    "pp-reviews": {
+      "name": "Avaliações de produtos",
+      "settings": {
+        "heading": {
+          "label": "Título"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Avaliações de produtos"
+        }
+      }
+    },
+    "product-recommendations": {
+      "name": "Peças relacionadas",
+      "settings": {
+        "heading": {
+          "label": "Título"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Peças relacionadas"
+        }
+      }
+    },
+    "rich-text": {
+      "name": "Manifesto da marca",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introdução"
+        },
+        "scheme": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Marfim"
+          },
+          "options__2": {
+            "label": "Pedra"
+          },
+          "options__3": {
+            "label": "Tinta"
+          }
+        },
+        "padding_top": {
+          "label": "Espaçamento superior"
+        },
+        "padding_bottom": {
+          "label": "Espaçamento inferior"
+        },
+        "text": {
+          "label": "Corpo"
+        },
+        "alignment": {
+          "label": "Alinhamento do texto",
+          "options__1": {
+            "label": "À esquerda"
+          },
+          "options__2": {
+            "label": "Centralizado"
+          }
+        },
+        "button": {
+          "label": "Texto do link"
+        },
+        "link": {
+          "label": "Destino do link"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Manifesto da marca"
+        }
+      }
+    },
+    "shoppable-lookbook": {
+      "name": "Lookbook comprável",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introdução"
+        },
+        "scheme": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Marfim"
+          },
+          "options__2": {
+            "label": "Pedra"
+          },
+          "options__3": {
+            "label": "Tinta"
+          }
+        },
+        "padding_top": {
+          "label": "Espaçamento superior"
+        },
+        "padding_bottom": {
+          "label": "Espaçamento inferior"
+        }
+      },
+      "blocks": {
+        "look": {
+          "name": "Look comprável",
+          "settings": {
+            "image": {
+              "label": "Imagem"
+            },
+            "fallback": {
+              "label": "Editorial em conjunto",
+              "options__1": {
+                "label": "Alfaiataria"
+              },
+              "options__2": {
+                "label": "História do linho"
+              },
+              "options__3": {
+                "label": "Textura"
+              },
+              "options__4": {
+                "label": "Artesanato"
+              },
+              "options__5": {
+                "label": "Guarda-roupa"
+              },
+              "options__6": {
+                "label": "Sobreposições para o dia a dia"
+              },
+              "options__7": {
+                "label": "Textura de tricô"
+              },
+              "options__8": {
+                "label": "Acessórios"
+              }
+            },
+            "alt": {
+              "label": "Descrição da imagem"
+            },
+            "eyebrow": {
+              "label": "Antetítulo"
+            },
+            "heading": {
+              "label": "Título do look"
+            },
+            "text": {
+              "label": "Dica de estilo"
+            },
+            "product_1": {
+              "label": "Primeiro produto"
+            },
+            "product_2": {
+              "label": "Segundo produto"
+            },
+            "product_3": {
+              "label": "Terceiro produto"
+            },
+            "button": {
+              "label": "Texto do link"
+            },
+            "link": {
+              "label": "Destino do link"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Lookbook comprável"
+        }
+      }
+    },
+    "video-reviews": {
+      "name": "Portrait video reviews",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introdução"
+        },
+        "scheme": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Marfim"
+          },
+          "options__2": {
+            "label": "Pedra"
+          },
+          "options__3": {
+            "label": "Tinta"
+          }
+        },
+        "padding_top": {
+          "label": "Espaçamento superior"
+        },
+        "padding_bottom": {
+          "label": "Espaçamento inferior"
+        },
+        "hint": {
+          "label": "Legenda do trilho"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "Avaliação em vídeo",
+          "settings": {
+            "video": {
+              "label": "Vídeo de cliente"
+            },
+            "poster": {
+              "label": "Imagem de capa (opcional)"
+            },
+            "fallback": {
+              "label": "Texto provisório do editor",
+              "options__1": {
+                "label": "Linho"
+              },
+              "options__2": {
+                "label": "Alfaiataria"
+              },
+              "options__3": {
+                "label": "Vestido"
+              },
+              "options__4": {
+                "label": "Para o dia a dia"
+              }
+            },
+            "title": {
+              "label": "Título acessível do vídeo"
+            },
+            "name": {
+              "label": "Nome do cliente ou criador"
+            },
+            "quote": {
+              "label": "Depoimento de cliente"
+            },
+            "rating": {
+              "label": "Avaliação em estrelas (0 oculta as estrelas)"
+            },
+            "product": {
+              "label": "Produto em destaque"
+            },
+            "captions": {
+              "label": "URL do arquivo de legendas (.vtt)"
+            },
+            "transcript": {
+              "label": "Transcrição do vídeo"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Portrait video reviews"
+        }
+      }
+    }
+  },
+  "settings_schema": {
+    "brand_identity": {
+      "name": "Identidade da marca",
+      "settings": {
+        "brand_name": {
+          "label": "Nome da marca",
+          "info": "Deixe em branco para usar o nome da sua loja."
+        },
+        "logo": {
+          "label": "Logo (opcional)"
+        },
+        "favicon": {
+          "label": "Favicon"
+        },
+        "instagram_url": {
+          "label": "URL do Instagram"
+        },
+        "pinterest_url": {
+          "label": "URL do Pinterest"
+        }
+      }
+    },
+    "palette": {
+      "name": "Paleta",
+      "settings": {
+        "color_background": {
+          "label": "Fundo marfim"
+        },
+        "color_text": {
+          "label": "Texto cor de tinta"
+        },
+        "color_accent": {
+          "label": "Detalhe bronze"
+        },
+        "color_surface": {
+          "label": "Superfícies em tom de pedra"
+        },
+        "color_border": {
+          "label": "Bordas"
+        }
+      }
+    },
+    "product_images": {
+      "name": "Imagens do produto",
+      "settings": {
+        "card_ratio": {
+          "label": "Proporção da imagem do card",
+          "options__1": {
+            "label": "Adaptar à imagem"
+          },
+          "options__2": {
+            "label": "Quadrado"
+          },
+          "options__3": {
+            "label": "Retrato"
+          }
+        },
+        "card_image_fit": {
+          "label": "Ajuste da imagem do card",
+          "options__1": {
+            "label": "Mostrar imagem inteira"
+          },
+          "options__2": {
+            "label": "Preencher o quadro (cortar)"
+          }
+        },
+        "product_image_fit": {
+          "label": "Ajuste da imagem da galeria de produtos",
+          "options__1": {
+            "label": "Mostrar imagem inteira"
+          },
+          "options__2": {
+            "label": "Preencher o quadro (cortar)"
+          },
+          "options__3": {
+            "label": "Adaptar à imagem"
+          }
+        }
+      }
+    }
+  }
+}

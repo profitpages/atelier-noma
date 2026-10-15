@@ -1,0 +1,1449 @@
+{
+  "sections": {
+    "benefits": {
+      "name": "Servicenotities",
+      "blocks": {
+        "note": {
+          "name": "Servicenotitie",
+          "settings": {
+            "text": {
+              "label": "Tekst"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Servicenotities"
+        }
+      }
+    },
+    "collection-cards": {
+      "name": "Collectieverhalen",
+      "blocks": {
+        "collection": {
+          "name": "Collectie",
+          "settings": {
+            "heading": {
+              "label": "Kop"
+            },
+            "collection": {
+              "label": "Collectie"
+            },
+            "image": {
+              "label": "Redactionele afbeelding"
+            },
+            "fallback": {
+              "label": "Redactionele bundel",
+              "options__1": {
+                "label": "Nieuw binnen"
+              },
+              "options__2": {
+                "label": "Essentials"
+              },
+              "options__3": {
+                "label": "Gelegenheid"
+              }
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Collectieverhalen"
+        }
+      }
+    },
+    "contact": {
+      "name": "Contact"
+    },
+    "customer-quotes": {
+      "name": "Klantreacties",
+      "settings": {
+        "eyebrow": {
+          "label": "Boventitel"
+        },
+        "heading": {
+          "label": "Kop"
+        },
+        "intro": {
+          "label": "Introductie"
+        },
+        "scheme": {
+          "label": "Kleurenpalet",
+          "options__1": {
+            "label": "Ivoor"
+          },
+          "options__2": {
+            "label": "Steen"
+          },
+          "options__3": {
+            "label": "Inkt"
+          }
+        },
+        "padding_top": {
+          "label": "Ruimte boven"
+        },
+        "padding_bottom": {
+          "label": "Ruimte onder"
+        }
+      },
+      "blocks": {
+        "quote": {
+          "name": "Klantreactie",
+          "settings": {
+            "quote": {
+              "label": "Klantcitaat"
+            },
+            "name": {
+              "label": "Naam van de klant"
+            },
+            "detail": {
+              "label": "Extra informatie"
+            },
+            "rating": {
+              "label": "Sterrenscore (0 verbergt sterren)"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Klantreacties"
+        }
+      }
+    },
+    "faq": {
+      "name": "Vragen en antwoorden",
+      "settings": {
+        "eyebrow": {
+          "label": "Boventitel"
+        },
+        "heading": {
+          "label": "Kop"
+        },
+        "intro": {
+          "label": "Introductie"
+        },
+        "scheme": {
+          "label": "Kleurenpalet",
+          "options__1": {
+            "label": "Ivoor"
+          },
+          "options__2": {
+            "label": "Steen"
+          },
+          "options__3": {
+            "label": "Inkt"
+          }
+        },
+        "padding_top": {
+          "label": "Ruimte boven"
+        },
+        "padding_bottom": {
+          "label": "Ruimte onder"
+        },
+        "open_first": {
+          "label": "Eerste antwoord openen"
+        },
+        "button": {
+          "label": "Linktekst"
+        },
+        "link": {
+          "label": "Linkbestemming"
+        }
+      },
+      "blocks": {
+        "question": {
+          "name": "Vraag",
+          "settings": {
+            "question": {
+              "label": "Vraag"
+            },
+            "answer": {
+              "label": "Antwoord"
+            },
+            "page": {
+              "label": "Antwoordpagina (vervangt tekst)"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Vragen en antwoorden"
+        }
+      }
+    },
+    "featured-product": {
+      "name": "Uitgelicht product",
+      "settings": {
+        "product": {
+          "label": "Product"
+        },
+        "eyebrow": {
+          "label": "Boventitel"
+        },
+        "fit": {
+          "label": "Pasvormnotitie"
+        },
+        "size_page": {
+          "label": "Maattabelpagina"
+        },
+        "header__5": {
+          "content": "Profit Pages-add-ons"
+        },
+        "pp_qb": {
+          "label": "Hoeveelheidskortingen tonen",
+          "info": "De staffels die je hebt ingesteld in Profit Pages → Bundle Offers. Verborgen bij producten zonder regel."
+        },
+        "pp_qb_heading": {
+          "label": "Kop voor hoeveelheidskortingen"
+        },
+        "pp_bundle": {
+          "label": "Samen gekocht tonen",
+          "info": "De bundel die je hebt ingesteld in Profit Pages → Bundle Offers. Verborgen bij producten zonder bundel."
+        },
+        "pp_bundle_heading": {
+          "label": "Kop voor samen gekocht"
+        }
+      },
+      "blocks": {
+        "accordion": {
+          "name": "Productdetails",
+          "settings": {
+            "heading": {
+              "label": "Kop"
+            },
+            "content": {
+              "label": "Inhoud"
+            },
+            "page": {
+              "label": "Pagina (vervangt inhoud)"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Uitgelicht product"
+        }
+      }
+    },
+    "featured-products": {
+      "name": "Geselecteerde items",
+      "settings": {
+        "eyebrow": {
+          "label": "Boventitel"
+        },
+        "heading": {
+          "label": "Kop"
+        },
+        "collection": {
+          "label": "Collectie"
+        },
+        "limit": {
+          "label": "Weer te geven producten"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Geselecteerde items"
+        }
+      }
+    },
+    "footer": {
+      "name": "Voettekst",
+      "settings": {
+        "description": {
+          "label": "Merkbeschrijving"
+        }
+      },
+      "blocks": {
+        "menu": {
+          "name": "Menukolom",
+          "settings": {
+            "heading": {
+              "label": "Kop"
+            },
+            "menu": {
+              "label": "Menu"
+            }
+          }
+        }
+      }
+    },
+    "header": {
+      "name": "Header",
+      "settings": {
+        "menu": {
+          "label": "Navigatiemenu"
+        },
+        "tagline": {
+          "label": "Ondertitel van woordmerk"
+        },
+        "announcement": {
+          "label": "Aankondiging (leeg laten om te verbergen)"
+        }
+      }
+    },
+    "hero": {
+      "name": "Redactionele hero",
+      "settings": {
+        "image": {
+          "label": "Campagneafbeelding"
+        },
+        "eyebrow": {
+          "label": "Boventitel"
+        },
+        "heading": {
+          "label": "Kop"
+        },
+        "description": {
+          "label": "Beschrijving"
+        },
+        "button": {
+          "label": "Knoptekst"
+        },
+        "link": {
+          "label": "Knoplink"
+        },
+        "note": {
+          "label": "Bijschrift aan de rand"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Redactionele hero"
+        }
+      }
+    },
+    "image-banner": {
+      "name": "Campaign image banner",
+      "settings": {
+        "eyebrow": {
+          "label": "Boventitel"
+        },
+        "heading": {
+          "label": "Kop"
+        },
+        "text": {
+          "label": "Hoofdtekst"
+        },
+        "image": {
+          "label": "Afbeelding"
+        },
+        "fallback": {
+          "label": "Redactionele bundel",
+          "options__1": {
+            "label": "Maatwerk"
+          },
+          "options__2": {
+            "label": "Linnenverhaal"
+          },
+          "options__3": {
+            "label": "Textuur"
+          },
+          "options__4": {
+            "label": "Vakmanschap"
+          },
+          "options__5": {
+            "label": "Garderobe"
+          },
+          "options__6": {
+            "label": "Laagjes voor elke dag"
+          },
+          "options__7": {
+            "label": "Gebreide textuur"
+          },
+          "options__8": {
+            "label": "Accessoires"
+          }
+        },
+        "alt": {
+          "label": "Afbeeldingsbeschrijving"
+        },
+        "button": {
+          "label": "Linktekst"
+        },
+        "link": {
+          "label": "Linkbestemming"
+        },
+        "height": {
+          "label": "Hoogte op desktop"
+        },
+        "overlay": {
+          "label": "Afbeelding donkerder maken"
+        },
+        "position": {
+          "label": "Uitlijning van inhoud",
+          "options__1": {
+            "label": "Links"
+          },
+          "options__2": {
+            "label": "Midden"
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Campaign image banner"
+        }
+      }
+    },
+    "image-story": {
+      "name": "Afbeelding en verhaal",
+      "settings": {
+        "image": {
+          "label": "Afbeelding"
+        },
+        "fallback": {
+          "label": "Bundelafbeelding",
+          "options__1": {
+            "label": "Maatwerk"
+          },
+          "options__2": {
+            "label": "Vakmanschap"
+          },
+          "options__3": {
+            "label": "Textuur"
+          },
+          "options__4": {
+            "label": "Garderobe"
+          },
+          "options__5": {
+            "label": "Laagjes voor elke dag"
+          }
+        },
+        "alt": {
+          "label": "Fallbackbeschrijving van afbeelding"
+        },
+        "eyebrow": {
+          "label": "Boventitel"
+        },
+        "heading": {
+          "label": "Kop"
+        },
+        "text": {
+          "label": "Hoofdtekst"
+        },
+        "button": {
+          "label": "Linktekst"
+        },
+        "link": {
+          "label": "Link"
+        },
+        "reverse": {
+          "label": "Afbeelding rechts"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Afbeelding en verhaal"
+        }
+      }
+    },
+    "image-with-text": {
+      "name": "Afbeelding met tekst",
+      "settings": {
+        "eyebrow": {
+          "label": "Boventitel"
+        },
+        "heading": {
+          "label": "Kop"
+        },
+        "intro": {
+          "label": "Introductie"
+        },
+        "scheme": {
+          "label": "Kleurenpalet",
+          "options__1": {
+            "label": "Ivoor"
+          },
+          "options__2": {
+            "label": "Steen"
+          },
+          "options__3": {
+            "label": "Inkt"
+          }
+        },
+        "padding_top": {
+          "label": "Ruimte boven"
+        },
+        "padding_bottom": {
+          "label": "Ruimte onder"
+        },
+        "image": {
+          "label": "Afbeelding"
+        },
+        "fallback": {
+          "label": "Redactionele bundel",
+          "options__1": {
+            "label": "Maatwerk"
+          },
+          "options__2": {
+            "label": "Linnenverhaal"
+          },
+          "options__3": {
+            "label": "Textuur"
+          },
+          "options__4": {
+            "label": "Vakmanschap"
+          },
+          "options__5": {
+            "label": "Garderobe"
+          },
+          "options__6": {
+            "label": "Laagjes voor elke dag"
+          },
+          "options__7": {
+            "label": "Gebreide textuur"
+          },
+          "options__8": {
+            "label": "Accessoires"
+          }
+        },
+        "alt": {
+          "label": "Afbeeldingsbeschrijving"
+        },
+        "text": {
+          "label": "Hoofdtekst"
+        },
+        "reverse": {
+          "label": "Afbeelding rechts"
+        },
+        "ratio": {
+          "label": "Afbeeldingsverhouding",
+          "options__1": {
+            "label": "Vierkant"
+          },
+          "options__2": {
+            "label": "Portret"
+          },
+          "options__3": {
+            "label": "Landschap"
+          }
+        },
+        "button": {
+          "label": "Linktekst"
+        },
+        "link": {
+          "label": "Linkbestemming"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Afbeelding met tekst"
+        }
+      }
+    },
+    "intro": {
+      "name": "Merkintroductie",
+      "settings": {
+        "eyebrow": {
+          "label": "Boventitel"
+        },
+        "heading": {
+          "label": "Kop"
+        },
+        "text": {
+          "label": "Hoofdtekst"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Merkintroductie"
+        }
+      }
+    },
+    "journal": {
+      "name": "Het journal",
+      "settings": {
+        "eyebrow": {
+          "label": "Boventitel"
+        },
+        "heading": {
+          "label": "Kop"
+        },
+        "blog": {
+          "label": "Blog"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Het journal"
+        }
+      }
+    },
+    "logo-strip": {
+      "name": "Pers- en partnerlogo's",
+      "settings": {
+        "eyebrow": {
+          "label": "Boventitel"
+        },
+        "heading": {
+          "label": "Kop"
+        },
+        "intro": {
+          "label": "Introductie"
+        },
+        "scheme": {
+          "label": "Kleurenpalet",
+          "options__1": {
+            "label": "Ivoor"
+          },
+          "options__2": {
+            "label": "Steen"
+          },
+          "options__3": {
+            "label": "Inkt"
+          }
+        },
+        "padding_top": {
+          "label": "Ruimte boven"
+        },
+        "padding_bottom": {
+          "label": "Ruimte onder"
+        }
+      },
+      "blocks": {
+        "logo": {
+          "name": "Logo",
+          "settings": {
+            "image": {
+              "label": "Logoafbeelding"
+            },
+            "alt": {
+              "label": "Naam van publicatie of partner"
+            },
+            "link": {
+              "label": "Link"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Pers- en partnerlogo's"
+        }
+      }
+    },
+    "main-404": {
+      "name": "Pagina niet gevonden"
+    },
+    "main-article": {
+      "name": "Journalartikel"
+    },
+    "main-blog": {
+      "name": "Journaloverzicht"
+    },
+    "main-cart": {
+      "name": "Winkeltas"
+    },
+    "main-collection": {
+      "name": "Collectie",
+      "settings": {
+        "eyebrow": {
+          "label": "Boventitel"
+        },
+        "description": {
+          "label": "Fallbackbeschrijving"
+        },
+        "image": {
+          "label": "Fallbackafbeelding van collectie"
+        },
+        "menu": {
+          "label": "Menú voor collectiecategorieën"
+        },
+        "show_filters": {
+          "label": "Shopify-collectiefilters tonen"
+        },
+        "per_page": {
+          "label": "Producten per pagina"
+        }
+      }
+    },
+    "main-list-collections": {
+      "name": "Alle collecties"
+    },
+    "main-page": {
+      "name": "Pagina"
+    },
+    "main-password": {
+      "name": "Binnenkort geopend"
+    },
+    "main-product": {
+      "name": "Productinformatie",
+      "settings": {
+        "eyebrow": {
+          "label": "Boventitel"
+        },
+        "fit": {
+          "label": "Pasvormnotitie"
+        },
+        "size_page": {
+          "label": "Maattabelpagina"
+        },
+        "header__4": {
+          "content": "Profit Pages-add-ons"
+        },
+        "pp_qb": {
+          "label": "Hoeveelheidskortingen tonen",
+          "info": "De staffels die je hebt ingesteld in Profit Pages → Bundle Offers. Verborgen bij producten zonder regel."
+        },
+        "pp_qb_heading": {
+          "label": "Kop voor hoeveelheidskortingen"
+        },
+        "pp_bundle": {
+          "label": "Samen gekocht tonen",
+          "info": "De bundel die je hebt ingesteld in Profit Pages → Bundle Offers. Verborgen bij producten zonder bundel."
+        },
+        "pp_bundle_heading": {
+          "label": "Kop voor samen gekocht"
+        }
+      },
+      "blocks": {
+        "accordion": {
+          "name": "Productdetails",
+          "settings": {
+            "heading": {
+              "label": "Kop"
+            },
+            "content": {
+              "label": "Inhoud"
+            },
+            "page": {
+              "label": "Pagina (vervangt inhoud)"
+            }
+          }
+        },
+        "rating": {
+          "name": "Beoordelingssterren",
+          "settings": {
+            "paragraph__1": {
+              "content": "Sterren worden alleen getoond als het product echte reviews heeft (Profit Pages-reviews of reviews van een app)."
+            },
+            "show_count": {
+              "label": "Het aantal reviews tonen"
+            }
+          }
+        },
+        "benefit_list": {
+          "name": "Voordelen met emoji's",
+          "settings": {
+            "source": {
+              "label": "Voordelen",
+              "options__1": {
+                "label": "Producthighlights, anders de lijst hieronder"
+              },
+              "options__2": {
+                "label": "Altijd de lijst hieronder"
+              }
+            },
+            "items": {
+              "label": "Lijst",
+              "info": "Eén per regel. Begin een regel met een emoji om die als markering te gebruiken."
+            },
+            "marker": {
+              "label": "Markering",
+              "options__1": {
+                "label": "Emoji aan het begin van de regel"
+              },
+              "options__2": {
+                "label": "Vinkje"
+              },
+              "options__3": {
+                "label": "Punt"
+              }
+            }
+          }
+        },
+        "urgency": {
+          "name": "Urgentietekst",
+          "settings": {
+            "paragraph__1": {
+              "content": "Alleen echte urgentie: een aftelling tot de dagelijkse verzenddeadline of een eigen, waarheidsgetrouwe tekst. Verzin nooit voorraad- of kijkersaantallen."
+            },
+            "mode": {
+              "label": "Tonen",
+              "options__1": {
+                "label": "Aftellen tot de verzenddeadline"
+              },
+              "options__2": {
+                "label": "Mijn eigen tekst"
+              }
+            },
+            "cutoff_hour": {
+              "label": "Verzenddeadline (lokale tijd van de winkel, uur)"
+            },
+            "weekdays_only": {
+              "label": "Alleen op werkdagen verzenden"
+            },
+            "before_text": {
+              "label": "Vóór de deadline",
+              "info": "[time] wordt de aftelling."
+            },
+            "after_text": {
+              "label": "Na de deadline"
+            },
+            "text": {
+              "label": "Mijn eigen tekst"
+            },
+            "icon": {
+              "label": "Pictogram",
+              "options__1": {
+                "label": "Klok"
+              },
+              "options__2": {
+                "label": "Bezorging"
+              },
+              "options__3": {
+                "label": "Doos"
+              },
+              "options__4": {
+                "label": "Bliksemschicht"
+              },
+              "options__5": {
+                "label": "Cadeau"
+              },
+              "options__6": {
+                "label": "Twinkeling"
+              }
+            }
+          }
+        },
+        "discount_code": {
+          "name": "Klikbare korting",
+          "settings": {
+            "paragraph__1": {
+              "content": "Maak de code eerst aan in Shopify-beheercentrum › Kortingen. Als je op de knop tikt, wordt de code gekopieerd en toegepast bij het afrekenen."
+            },
+            "code": {
+              "label": "Kortingscode"
+            },
+            "title": {
+              "label": "Titel"
+            },
+            "text": {
+              "label": "Lijn"
+            },
+            "button_label": {
+              "label": "Knoptekst"
+            },
+            "applied_label": {
+              "label": "Label na toepassen"
+            }
+          }
+        },
+        "checkpoints": {
+          "name": "Verzendstatussen",
+          "settings": {
+            "paragraph__1": {
+              "content": "Datums worden berekend vanaf vandaag in de tijdzone van je winkel. Stel je echte verzend- en bezorgtijden in."
+            },
+            "ship_days": {
+              "label": "Dagen tot verzending"
+            },
+            "min_days": {
+              "label": "Bezorgd na minstens (dagen)"
+            },
+            "max_days": {
+              "label": "Bezorgd na maximaal (dagen)"
+            },
+            "skip_weekends": {
+              "label": "Alleen werkdagen tellen"
+            },
+            "ordered_label": {
+              "label": "Eerste stap"
+            },
+            "shipped_label": {
+              "label": "Tweede stap"
+            },
+            "delivered_label": {
+              "label": "Derde stap"
+            }
+          }
+        }
+      }
+    },
+    "main-search": {
+      "name": "Zoekresultaten"
+    },
+    "multicolumn": {
+      "name": "Multicolumn features",
+      "settings": {
+        "eyebrow": {
+          "label": "Boventitel"
+        },
+        "heading": {
+          "label": "Kop"
+        },
+        "intro": {
+          "label": "Introductie"
+        },
+        "scheme": {
+          "label": "Kleurenpalet",
+          "options__1": {
+            "label": "Ivoor"
+          },
+          "options__2": {
+            "label": "Steen"
+          },
+          "options__3": {
+            "label": "Inkt"
+          }
+        },
+        "padding_top": {
+          "label": "Ruimte boven"
+        },
+        "padding_bottom": {
+          "label": "Ruimte onder"
+        },
+        "columns": {
+          "label": "Kolommen op desktop"
+        },
+        "show_images": {
+          "label": "Afbeeldingen tonen"
+        },
+        "ratio": {
+          "label": "Afbeeldingsverhouding",
+          "options__1": {
+            "label": "Landschap"
+          },
+          "options__2": {
+            "label": "Vierkant"
+          },
+          "options__3": {
+            "label": "Portret"
+          }
+        }
+      },
+      "blocks": {
+        "column": {
+          "name": "Functiekolom",
+          "settings": {
+            "image": {
+              "label": "Afbeelding"
+            },
+            "fallback": {
+              "label": "Redactionele bundel",
+              "options__1": {
+                "label": "Maatwerk"
+              },
+              "options__2": {
+                "label": "Linnenverhaal"
+              },
+              "options__3": {
+                "label": "Textuur"
+              },
+              "options__4": {
+                "label": "Vakmanschap"
+              },
+              "options__5": {
+                "label": "Garderobe"
+              },
+              "options__6": {
+                "label": "Laagjes voor elke dag"
+              },
+              "options__7": {
+                "label": "Gebreide textuur"
+              },
+              "options__8": {
+                "label": "Accessoires"
+              }
+            },
+            "alt": {
+              "label": "Afbeeldingsbeschrijving"
+            },
+            "heading": {
+              "label": "Kop"
+            },
+            "text": {
+              "label": "Hoofdtekst"
+            },
+            "button": {
+              "label": "Linktekst"
+            },
+            "link": {
+              "label": "Linkbestemming"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Multicolumn features"
+        }
+      }
+    },
+    "multirow": {
+      "name": "Multirow stories",
+      "settings": {
+        "eyebrow": {
+          "label": "Boventitel"
+        },
+        "heading": {
+          "label": "Kop"
+        },
+        "intro": {
+          "label": "Introductie"
+        },
+        "scheme": {
+          "label": "Kleurenpalet",
+          "options__1": {
+            "label": "Ivoor"
+          },
+          "options__2": {
+            "label": "Steen"
+          },
+          "options__3": {
+            "label": "Inkt"
+          }
+        },
+        "padding_top": {
+          "label": "Ruimte boven"
+        },
+        "padding_bottom": {
+          "label": "Ruimte onder"
+        },
+        "alternate": {
+          "label": "Afbeeldingen afwisselen"
+        }
+      },
+      "blocks": {
+        "row": {
+          "name": "Verhaalrij",
+          "settings": {
+            "image": {
+              "label": "Afbeelding"
+            },
+            "fallback": {
+              "label": "Redactionele bundel",
+              "options__1": {
+                "label": "Maatwerk"
+              },
+              "options__2": {
+                "label": "Linnenverhaal"
+              },
+              "options__3": {
+                "label": "Textuur"
+              },
+              "options__4": {
+                "label": "Vakmanschap"
+              },
+              "options__5": {
+                "label": "Garderobe"
+              },
+              "options__6": {
+                "label": "Laagjes voor elke dag"
+              },
+              "options__7": {
+                "label": "Gebreide textuur"
+              },
+              "options__8": {
+                "label": "Accessoires"
+              }
+            },
+            "alt": {
+              "label": "Afbeeldingsbeschrijving"
+            },
+            "eyebrow": {
+              "label": "Boventitel"
+            },
+            "heading": {
+              "label": "Kop"
+            },
+            "text": {
+              "label": "Hoofdtekst"
+            },
+            "button": {
+              "label": "Linktekst"
+            },
+            "link": {
+              "label": "Linkbestemming"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Multirow stories"
+        }
+      }
+    },
+    "newsletter": {
+      "name": "Notities van Noma",
+      "settings": {
+        "eyebrow": {
+          "label": "Boventitel"
+        },
+        "heading": {
+          "label": "Kop"
+        },
+        "description": {
+          "label": "Beschrijving"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Notities van Noma"
+        }
+      }
+    },
+    "pp-cart-extras": {
+      "name": "Cart add-ons"
+    },
+    "pp-reviews": {
+      "name": "Productbeoordelingen",
+      "settings": {
+        "heading": {
+          "label": "Kop"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Productbeoordelingen"
+        }
+      }
+    },
+    "product-recommendations": {
+      "name": "Bijpassende items",
+      "settings": {
+        "heading": {
+          "label": "Kop"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Bijpassende items"
+        }
+      }
+    },
+    "rich-text": {
+      "name": "Merkverklaring",
+      "settings": {
+        "eyebrow": {
+          "label": "Boventitel"
+        },
+        "heading": {
+          "label": "Kop"
+        },
+        "intro": {
+          "label": "Introductie"
+        },
+        "scheme": {
+          "label": "Kleurenpalet",
+          "options__1": {
+            "label": "Ivoor"
+          },
+          "options__2": {
+            "label": "Steen"
+          },
+          "options__3": {
+            "label": "Inkt"
+          }
+        },
+        "padding_top": {
+          "label": "Ruimte boven"
+        },
+        "padding_bottom": {
+          "label": "Ruimte onder"
+        },
+        "text": {
+          "label": "Hoofdtekst"
+        },
+        "alignment": {
+          "label": "Tekstuitlijning",
+          "options__1": {
+            "label": "Links"
+          },
+          "options__2": {
+            "label": "Midden"
+          }
+        },
+        "button": {
+          "label": "Linktekst"
+        },
+        "link": {
+          "label": "Linkbestemming"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Merkverklaring"
+        }
+      }
+    },
+    "shoppable-lookbook": {
+      "name": "Shopbare lookbook",
+      "settings": {
+        "eyebrow": {
+          "label": "Boventitel"
+        },
+        "heading": {
+          "label": "Kop"
+        },
+        "intro": {
+          "label": "Introductie"
+        },
+        "scheme": {
+          "label": "Kleurenpalet",
+          "options__1": {
+            "label": "Ivoor"
+          },
+          "options__2": {
+            "label": "Steen"
+          },
+          "options__3": {
+            "label": "Inkt"
+          }
+        },
+        "padding_top": {
+          "label": "Ruimte boven"
+        },
+        "padding_bottom": {
+          "label": "Ruimte onder"
+        }
+      },
+      "blocks": {
+        "look": {
+          "name": "Shopbare look",
+          "settings": {
+            "image": {
+              "label": "Afbeelding"
+            },
+            "fallback": {
+              "label": "Redactionele bundel",
+              "options__1": {
+                "label": "Maatwerk"
+              },
+              "options__2": {
+                "label": "Linnenverhaal"
+              },
+              "options__3": {
+                "label": "Textuur"
+              },
+              "options__4": {
+                "label": "Vakmanschap"
+              },
+              "options__5": {
+                "label": "Garderobe"
+              },
+              "options__6": {
+                "label": "Laagjes voor elke dag"
+              },
+              "options__7": {
+                "label": "Gebreide textuur"
+              },
+              "options__8": {
+                "label": "Accessoires"
+              }
+            },
+            "alt": {
+              "label": "Afbeeldingsbeschrijving"
+            },
+            "eyebrow": {
+              "label": "Boventitel"
+            },
+            "heading": {
+              "label": "Looktitel"
+            },
+            "text": {
+              "label": "Stylingtip"
+            },
+            "product_1": {
+              "label": "Eerste product"
+            },
+            "product_2": {
+              "label": "Tweede product"
+            },
+            "product_3": {
+              "label": "Derde product"
+            },
+            "button": {
+              "label": "Linktekst"
+            },
+            "link": {
+              "label": "Linkbestemming"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Shopbare lookbook"
+        }
+      }
+    },
+    "video-reviews": {
+      "name": "Portrait video reviews",
+      "settings": {
+        "eyebrow": {
+          "label": "Boventitel"
+        },
+        "heading": {
+          "label": "Kop"
+        },
+        "intro": {
+          "label": "Introductie"
+        },
+        "scheme": {
+          "label": "Kleurenpalet",
+          "options__1": {
+            "label": "Ivoor"
+          },
+          "options__2": {
+            "label": "Steen"
+          },
+          "options__3": {
+            "label": "Inkt"
+          }
+        },
+        "padding_top": {
+          "label": "Ruimte boven"
+        },
+        "padding_bottom": {
+          "label": "Ruimte onder"
+        },
+        "hint": {
+          "label": "Bijschrift voor carrousel"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "Videoreview",
+          "settings": {
+            "video": {
+              "label": "Klantvideo"
+            },
+            "poster": {
+              "label": "Omslagafbeelding (optioneel)"
+            },
+            "fallback": {
+              "label": "Voorbeeld voor editor",
+              "options__1": {
+                "label": "Linnen"
+              },
+              "options__2": {
+                "label": "Maatwerk"
+              },
+              "options__3": {
+                "label": "Jurk"
+              },
+              "options__4": {
+                "label": "Alledaags"
+              }
+            },
+            "title": {
+              "label": "Toegankelijke videotitel"
+            },
+            "name": {
+              "label": "Naam van klant of maker"
+            },
+            "quote": {
+              "label": "Klantcitaat"
+            },
+            "rating": {
+              "label": "Sterrenscore (0 verbergt sterren)"
+            },
+            "product": {
+              "label": "Uitgelicht product"
+            },
+            "captions": {
+              "label": "URL van ondertitelbestand (.vtt)"
+            },
+            "transcript": {
+              "label": "Videotranscript"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Portrait video reviews"
+        }
+      }
+    }
+  },
+  "settings_schema": {
+    "brand_identity": {
+      "name": "Merkidentiteit",
+      "settings": {
+        "brand_name": {
+          "label": "Merknaam",
+          "info": "Laat leeg om de naam van je winkel te gebruiken."
+        },
+        "logo": {
+          "label": "Logo (optioneel)"
+        },
+        "favicon": {
+          "label": "Favicon"
+        },
+        "instagram_url": {
+          "label": "Instagram-URL"
+        },
+        "pinterest_url": {
+          "label": "Pinterest-URL"
+        }
+      }
+    },
+    "palette": {
+      "name": "Kleurenpalet",
+      "settings": {
+        "color_background": {
+          "label": "Ivoorkleurige achtergrond"
+        },
+        "color_text": {
+          "label": "Inktkleurige tekst"
+        },
+        "color_accent": {
+          "label": "Bronzen accentkleur"
+        },
+        "color_surface": {
+          "label": "Steenlook"
+        },
+        "color_border": {
+          "label": "Randen"
+        }
+      }
+    },
+    "product_images": {
+      "name": "Productafbeeldingen",
+      "settings": {
+        "card_ratio": {
+          "label": "Beeldverhouding van productkaart",
+          "options__1": {
+            "label": "Aanpassen aan afbeelding"
+          },
+          "options__2": {
+            "label": "Vierkant"
+          },
+          "options__3": {
+            "label": "Portret"
+          }
+        },
+        "card_image_fit": {
+          "label": "Pasvorm van productafbeelding",
+          "options__1": {
+            "label": "Hele afbeelding tonen"
+          },
+          "options__2": {
+            "label": "Kader vullen (bijsnijden)"
+          }
+        },
+        "product_image_fit": {
+          "label": "Pasvorm van productafbeeldingengalerij",
+          "options__1": {
+            "label": "Hele afbeelding tonen"
+          },
+          "options__2": {
+            "label": "Kader vullen (bijsnijden)"
+          },
+          "options__3": {
+            "label": "Aanpassen aan afbeelding"
+          }
+        }
+      }
+    }
+  }
+}

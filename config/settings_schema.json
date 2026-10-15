@@ -8,68 +8,129 @@
     "theme_support_url": "https://help.shopify.com/"
   },
   {
-    "name": "Brand identity",
+    "name": "t:settings_schema.brand_identity.name",
     "settings": [
       {
         "type": "text",
         "id": "brand_name",
-        "label": "Brand name",
-        "info": "Leave blank to use your store name."
+        "label": "t:settings_schema.brand_identity.settings.brand_name.label",
+        "info": "t:settings_schema.brand_identity.settings.brand_name.info"
       },
       {
         "type": "image_picker",
         "id": "logo",
-        "label": "Logo (optional)"
+        "label": "t:settings_schema.brand_identity.settings.logo.label"
       },
       {
         "type": "image_picker",
         "id": "favicon",
-        "label": "Favicon"
+        "label": "t:settings_schema.brand_identity.settings.favicon.label"
       },
       {
         "type": "url",
         "id": "instagram_url",
-        "label": "Instagram URL"
+        "label": "t:settings_schema.brand_identity.settings.instagram_url.label"
       },
       {
         "type": "url",
         "id": "pinterest_url",
-        "label": "Pinterest URL"
+        "label": "t:settings_schema.brand_identity.settings.pinterest_url.label"
       }
     ]
   },
   {
-    "name": "Palette",
+    "name": "t:settings_schema.palette.name",
     "settings": [
       {
         "type": "color",
         "id": "color_background",
-        "label": "Ivory background",
+        "label": "t:settings_schema.palette.settings.color_background.label",
         "default": "#f7f4ee"
       },
       {
         "type": "color",
         "id": "color_text",
-        "label": "Ink text",
+        "label": "t:settings_schema.palette.settings.color_text.label",
         "default": "#292820"
       },
       {
         "type": "color",
         "id": "color_accent",
-        "label": "Bronze accent",
+        "label": "t:settings_schema.palette.settings.color_accent.label",
         "default": "#6b4d36"
       },
       {
         "type": "color",
         "id": "color_surface",
-        "label": "Stone surfaces",
+        "label": "t:settings_schema.palette.settings.color_surface.label",
         "default": "#e9e4d9"
       },
       {
         "type": "color",
         "id": "color_border",
-        "label": "Borders",
+        "label": "t:settings_schema.palette.settings.color_border.label",
         "default": "#d9d4c9"
+      }
+    ]
+  },
+  {
+    "name": "t:settings_schema.product_images.name",
+    "settings": [
+      {
+        "type": "select",
+        "id": "card_ratio",
+        "label": "t:settings_schema.product_images.settings.card_ratio.label",
+        "options": [
+          {
+            "value": "adapt",
+            "label": "t:settings_schema.product_images.settings.card_ratio.options__1.label"
+          },
+          {
+            "value": "square",
+            "label": "t:settings_schema.product_images.settings.card_ratio.options__2.label"
+          },
+          {
+            "value": "portrait",
+            "label": "t:settings_schema.product_images.settings.card_ratio.options__3.label"
+          }
+        ],
+        "default": "adapt"
+      },
+      {
+        "type": "select",
+        "id": "card_image_fit",
+        "label": "t:settings_schema.product_images.settings.card_image_fit.label",
+        "options": [
+          {
+            "value": "contain",
+            "label": "t:settings_schema.product_images.settings.card_image_fit.options__1.label"
+          },
+          {
+            "value": "cover",
+            "label": "t:settings_schema.product_images.settings.card_image_fit.options__2.label"
+          }
+        ],
+        "default": "contain"
+      },
+      {
+        "type": "select",
+        "id": "product_image_fit",
+        "label": "t:settings_schema.product_images.settings.product_image_fit.label",
+        "options": [
+          {
+            "value": "contain",
+            "label": "t:settings_schema.product_images.settings.product_image_fit.options__1.label"
+          },
+          {
+            "value": "cover",
+            "label": "t:settings_schema.product_images.settings.product_image_fit.options__2.label"
+          },
+          {
+            "value": "adapt",
+            "label": "t:settings_schema.product_images.settings.product_image_fit.options__3.label"
+          }
+        ],
+        "default": "contain"
       }
     ]
   }
